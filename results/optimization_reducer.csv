@@ -1,0 +1,7 @@
+configuration,workers,batch_rows,reduce_mode,stack_size,trial,seconds,peak_rss_mb,returncode
+baseline,1,250,sqlite,10,1,54.454,124.68,0
+optimized,1,250,memory,10,1,43.719,139.03,0
+optimized,1,250,memory,10,2,42.225,138.01,0
+baseline,1,250,sqlite,10,2,59.899,127.71,0
+baseline,1,250,sqlite,10,3,55.943,126.59,0
+optimized,1,250,memory,10,3,55.042,138.59,0

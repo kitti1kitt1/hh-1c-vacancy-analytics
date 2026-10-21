@@ -1,0 +1,7 @@
+configuration,workers,stack_size,trial,seconds,peak_rss_mb,returncode
+baseline,1,10,1,70.166,125.62,0
+baseline,1,10,2,58.644,125.95,0
+baseline,1,10,3,69.261,128.22,0
+optimized,2,10,1,90.501,178.47,0
+optimized,2,10,2,95.942,177.17,0
+optimized,2,10,3,97.953,175.66,0

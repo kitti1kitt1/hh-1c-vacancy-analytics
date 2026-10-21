@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+*.csv
+!tests/fixture.csv
+results/
+.DS_Store
+
+# Include compact final analysis and profiling results
+!results/
+results/*
+!results/analysis/
+!results/analysis/**
+!results/profiling/
+!results/profiling/**
+*.bak

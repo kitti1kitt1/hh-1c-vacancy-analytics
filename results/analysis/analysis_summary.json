@@ -1,0 +1,11 @@
+{
+  "variant_vacancies": 21089,
+  "vacancies_with_rub_salary": 12684,
+  "median_rub": 150000.0,
+  "paid_combination_min_support": 20,
+  "three_regions": [
+    "Москва",
+    "Санкт-Петербург",
+    "Екатеринбург"
+  ]
+}

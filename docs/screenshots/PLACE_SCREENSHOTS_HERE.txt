@@ -1,0 +1,5 @@
+Перед созданием PDF добавьте реальные скриншоты ваших запусков .png:
+01_rustfs.png, 02_bucket.png, 03_mapper_recovery.png,
+04_verification.png, 05_benchmark.png.
+
+Никакие изображения из примеров или чужих работ не подходят.

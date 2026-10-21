@@ -1,0 +1,25 @@
+{
+  "matched": true,
+  "checks": [
+    {
+      "k": 1,
+      "mapreduce_rows": 2345,
+      "duckdb_rows": 2345,
+      "equal": true
+    },
+    {
+      "k": 2,
+      "mapreduce_rows": 24851,
+      "duckdb_rows": 24851,
+      "equal": true
+    },
+    {
+      "k": 3,
+      "mapreduce_rows": 92010,
+      "duckdb_rows": 92010,
+      "equal": true
+    }
+  ],
+  "mismatches_sample": [],
+  "selected_vacancies": 21089
+}

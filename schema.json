@@ -1,0 +1,28 @@
+{
+  "IMPORTANT": "Фактические столбцы установлены по inspect it_vacancies_2024.csv от 2026-10-17. Фильтр: role=Программист, разработчик И название вакансии содержит 1С/1C, исключая 1С-Битрикс. Сверьте правило с официальным описанием варианта.",
+  "variant": 8,
+  "role_value": "Программист, разработчик",
+  "columns": {
+    "role": "role",
+    "title": "name",
+    "skills": "key_skills",
+    "region": "area",
+    "salary_from": "salary_from",
+    "salary_to": "salary_to",
+    "salary_currency": "currency"
+  },
+  "delimiter": ",",
+  "skills_format": "delimited",
+  "skills_separator": ";",
+  "role_match": "exact",
+  "title_1c_pattern": "(^|[^0-9a-zа-яё])1\\s*[cс]([^0-9a-zа-яё]|$)",
+  "title_exclude_pattern": "1\\s*[cс]\\s*[-–—]?\\s*битрикс",
+  "currency_values_rub": [
+    "RUR",
+    "RUB",
+    "руб.",
+    "руб",
+    "₽"
+  ],
+  "min_paid_combination": 20
+}
