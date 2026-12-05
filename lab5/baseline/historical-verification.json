@@ -1,0 +1,18 @@
+{
+  "source": "s3://hh-lake/results/mapreduce/stack_20/",
+  "hashes": {
+    "skills_1.csv": {
+      "local_rerun": "a26e99b6a1c5dc240c471a052ca92a84111d851769f387cc98beae91fc74bfa3",
+      "lab3_s3": "a26e99b6a1c5dc240c471a052ca92a84111d851769f387cc98beae91fc74bfa3"
+    },
+    "skills_2.csv": {
+      "local_rerun": "9b4b50f735a6d2e8e758ca4512faa98177d9876ca66e6fec0ca2d0e803b461be",
+      "lab3_s3": "9b4b50f735a6d2e8e758ca4512faa98177d9876ca66e6fec0ca2d0e803b461be"
+    },
+    "skills_3.csv": {
+      "local_rerun": "69dc92398058a39f9cbe8ae2c64745e04e9e8bed46e5a566799cc9641e4f519c",
+      "lab3_s3": "69dc92398058a39f9cbe8ae2c64745e04e9e8bed46e5a566799cc9641e4f519c"
+    }
+  },
+  "equal_all_three_files": true
+}

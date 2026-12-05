@@ -1,0 +1,724 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-scheduling get events -o json
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:03Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cpu-blocker",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1307",
+                "uid": "62ab89fb-1515-4761-b7d5-d3ab892abfa3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:03Z",
+            "message": "Successfully assigned lab5-scheduling/cpu-blocker to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:03Z",
+                "name": "cpu-blocker.18ee63898ea148f9",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1309",
+                "uid": "54af294f-e9cd-45a3-b284-578002723db1"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:04Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-blocker",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1308",
+                "uid": "62ab89fb-1515-4761-b7d5-d3ab892abfa3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:04Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:04Z",
+                "name": "cpu-blocker.18ee6389abbf94d0",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1313",
+                "uid": "66c22f7e-aff5-4a79-862b-4e9271f57059"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:04Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-blocker",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1308",
+                "uid": "62ab89fb-1515-4761-b7d5-d3ab892abfa3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:04Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:04Z",
+                "name": "cpu-blocker.18ee6389add22176",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1315",
+                "uid": "f43ad0c3-3bad-4795-a290-de90d3a17ffb"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:04Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-blocker",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1308",
+                "uid": "62ab89fb-1515-4761-b7d5-d3ab892abfa3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:04Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:04Z",
+                "name": "cpu-blocker.18ee6389b37255be",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1316",
+                "uid": "0868ab82-d4b3-42d4-8105-e5b1850c9dcf"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:08Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-blocker",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1308",
+                "uid": "62ab89fb-1515-4761-b7d5-d3ab892abfa3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:08Z",
+            "message": "Stopping container sleep",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:08Z",
+                "name": "cpu-blocker.18ee638a922703f0",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1329",
+                "uid": "8cea0f09-7f30-489b-af21-4faa507c452a"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1321",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:07Z",
+            "message": "0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:07Z",
+                "name": "cpu-waiter.18ee638a604e5159",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1322",
+                "uid": "c85168e9-139c-4731-918a-e2271deb58d6"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:10Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1323",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:10Z",
+            "message": "Successfully assigned lab5-scheduling/cpu-waiter to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:10Z",
+                "name": "cpu-waiter.18ee638b14d0469f",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1336",
+                "uid": "d1f3f6e0-77a0-41b7-8b77-ef5bb36727c6"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:10Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1335",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:10Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:10Z",
+                "name": "cpu-waiter.18ee638b3158b4d5",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1340",
+                "uid": "cf43b6b9-5257-4a98-9579-31dd9468f7b6"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:10Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1335",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:10Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:10Z",
+                "name": "cpu-waiter.18ee638b32f54c4f",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1342",
+                "uid": "f6c407db-2d74-4e99-b06d-8e4bd951a465"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:10Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1335",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:10Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:10Z",
+                "name": "cpu-waiter.18ee638b3977419b",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1343",
+                "uid": "41beb8b8-ca9c-42e0-a591-7a3e744125cf"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:14Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "cpu-waiter",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1335",
+                "uid": "8478b90f-f1f7-460d-b69a-6a47a995b571"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:14Z",
+            "message": "Stopping container sleep",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:14Z",
+                "name": "cpu-waiter.18ee638c18393711",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1351",
+                "uid": "2faa4f45-d95a-4c00-9f46-0d179dbea9c2"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1374",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:21Z",
+            "message": "0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node lab5-control-plane, preempting 1 victims",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:21Z",
+                "name": "high-priority.18ee638db438412c",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1375",
+                "uid": "e2692ef0-c6e2-451b-b8a2-9b679d0e8eba"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1376",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:23Z",
+            "message": "Successfully assigned lab5-scheduling/high-priority to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:23Z",
+                "name": "high-priority.18ee638e40d21934",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1386",
+                "uid": "2e9b6b21-3714-4f3c-8a24-beddc7c6c901"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1385",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:24Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:24Z",
+                "name": "high-priority.18ee638e6226d324",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1392",
+                "uid": "1ae6acfd-112d-4b7c-af23-dacdd711198e"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1385",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:24Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:24Z",
+                "name": "high-priority.18ee638e645abfa8",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1394",
+                "uid": "b3035eeb-70a5-4e14-b23c-0a3744336bfc"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1385",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:24Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:24Z",
+                "name": "high-priority.18ee638e6af23677",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1395",
+                "uid": "1482a393-fe6b-4624-a5d8-1895fc8ebe00"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:17Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1359",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:17Z",
+            "message": "Successfully assigned lab5-scheduling/low-priority to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:17Z",
+                "name": "low-priority.18ee638cc7c3fd3c",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1361",
+                "uid": "8779c87b-3328-4e4a-9941-effc61f99262"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1360",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:18Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:18Z",
+                "name": "low-priority.18ee638ce516e80c",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1366",
+                "uid": "a41e0325-c80a-4fb9-b378-844c03bd64ba"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1360",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:18Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:18Z",
+                "name": "low-priority.18ee638ce70f78ef",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1368",
+                "uid": "236a7d80-91d4-4228-aad3-2145d9f6ad66"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1360",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:18Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:18Z",
+                "name": "low-priority.18ee638cec22f0dc",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1370",
+                "uid": "db5b721b-ad51-43c1-8b4f-6f9c18ebf8cb"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1371",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:21Z",
+            "message": "Preempted by pod dba8108f-2730-4abd-9bef-37aaea5aa096 on node lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:21Z",
+                "name": "low-priority.18ee638db78dae66",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1379",
+                "uid": "da847d20-b87e-4908-8b11-b5f6cfe829bd"
+            },
+            "reason": "Preempted",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "low-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1360",
+                "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:21Z",
+            "message": "Stopping container sleep",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:21Z",
+                "name": "low-priority.18ee638db80ba4b1",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1380",
+                "uid": "0ab5cec2-b3c6-4407-881f-4f1e16a2ce8b"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
+
+EXIT_CODE: 0

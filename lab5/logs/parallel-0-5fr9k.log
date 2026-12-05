@@ -1,0 +1,20 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 logs parallel-0-5fr9k
+LAB5 worker started
+{
+  "index": 0,
+  "input_rows": 57347,
+  "selected_vacancies": 5260,
+  "distinct_pairs": 16818,
+  "seconds": 14.101,
+  "memory": {
+    "self_maxrss_kib": 60008,
+    "children_maxrss_kib": 11092,
+    "memory.peak": 59367424,
+    "memory.current": 48205824,
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "source_key": "lab5/input/part-000.csv",
+  "stack_size": 20
+}
+
+EXIT_CODE: 0

@@ -1,0 +1,79 @@
+{
+  "input_rows": 229388,
+  "selected_vacancies": 21089,
+  "distinct_pairs": 32840,
+  "parts": [
+    {
+      "index": 0,
+      "input_rows": 57347,
+      "selected_vacancies": 5260,
+      "distinct_pairs": 16818,
+      "seconds": 14.101,
+      "memory": {
+        "self_maxrss_kib": 60008,
+        "children_maxrss_kib": 11092,
+        "memory.peak": 59367424,
+        "memory.current": 48205824,
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "source_key": "lab5/input/part-000.csv",
+      "stack_size": 20
+    },
+    {
+      "index": 1,
+      "input_rows": 57347,
+      "selected_vacancies": 5230,
+      "distinct_pairs": 16745,
+      "seconds": 14.023,
+      "memory": {
+        "self_maxrss_kib": 62132,
+        "children_maxrss_kib": 11100,
+        "memory.peak": 58707968,
+        "memory.current": 47861760,
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "source_key": "lab5/input/part-001.csv",
+      "stack_size": 20
+    },
+    {
+      "index": 2,
+      "input_rows": 57347,
+      "selected_vacancies": 5286,
+      "distinct_pairs": 15402,
+      "seconds": 14.097,
+      "memory": {
+        "self_maxrss_kib": 59608,
+        "children_maxrss_kib": 10620,
+        "memory.peak": 62013440,
+        "memory.current": 47464448,
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "source_key": "lab5/input/part-002.csv",
+      "stack_size": 20
+    },
+    {
+      "index": 3,
+      "input_rows": 57347,
+      "selected_vacancies": 5313,
+      "distinct_pairs": 15220,
+      "seconds": 14.344,
+      "memory": {
+        "self_maxrss_kib": 60720,
+        "children_maxrss_kib": 11072,
+        "memory.peak": 57405440,
+        "memory.current": 53198848,
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "source_key": "lab5/input/part-003.csv",
+      "stack_size": 20
+    }
+  ],
+  "memory": {
+    "self_maxrss_kib": 66696,
+    "children_maxrss_kib": 11184,
+    "memory.peak": 61571072,
+    "memory.current": 61571072,
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "pairs_sha256": "9b4b50f735a6d2e8e758ca4512faa98177d9876ca66e6fec0ca2d0e803b461be"
+}

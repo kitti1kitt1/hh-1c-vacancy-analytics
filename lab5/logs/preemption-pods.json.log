@@ -1,0 +1,243 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-scheduling get pods -o json
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"name\":\"high-priority\",\"namespace\":\"lab5-scheduling\"},\"spec\":{\"containers\":[{\"command\":[\"python\",\"-c\",\"import time; time.sleep(1800)\"],\"image\":\"lab5-skills:local\",\"imagePullPolicy\":\"Never\",\"name\":\"sleep\",\"resources\":{\"limits\":{\"cpu\":\"10850m\",\"memory\":\"32Mi\"},\"requests\":{\"cpu\":\"10850m\",\"memory\":\"32Mi\"}}}],\"priorityClassName\":\"lab5-high\",\"restartPolicy\":\"Never\",\"terminationGracePeriodSeconds\":1}}\n"
+                },
+                "creationTimestamp": "2026-12-05T14:59:21Z",
+                "generation": 1,
+                "name": "high-priority",
+                "namespace": "lab5-scheduling",
+                "resourceVersion": "1396",
+                "uid": "dba8108f-2730-4abd-9bef-37aaea5aa096"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "command": [
+                            "python",
+                            "-c",
+                            "import time; time.sleep(1800)"
+                        ],
+                        "image": "lab5-skills:local",
+                        "imagePullPolicy": "Never",
+                        "name": "sleep",
+                        "resources": {
+                            "limits": {
+                                "cpu": "10850m",
+                                "memory": "32Mi"
+                            },
+                            "requests": {
+                                "cpu": "10850m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-vmhpb",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "lab5-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 1000,
+                "priorityClassName": "lab5-high",
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-vmhpb",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "10850m",
+                    "memory": "32Mi"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-05T14:59:24Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-05T14:59:24Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-05T14:59:24Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-05T14:59:24Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-05T14:59:23Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "10850m",
+                            "memory": "32Mi"
+                        },
+                        "containerID": "containerd://2283ad5bf3c3d60817810dfecb76f4ee9f556e610e0fc98f8330537d14f9d7fc",
+                        "image": "docker.io/library/lab5-skills:local",
+                        "imageID": "docker.io/library/import-2026-12-05@sha256:f1e61fa42286067a7cf0787e3f90d91000dc335f4e42f7494125cb0ae8f00330",
+                        "lastState": {},
+                        "name": "sleep",
+                        "ready": true,
+                        "resources": {
+                            "limits": {
+                                "cpu": "10850m",
+                                "memory": "32Mi"
+                            },
+                            "requests": {
+                                "cpu": "10850m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-12-05T14:59:24Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-vmhpb",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.26.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.26.0.2"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Running",
+                "podIP": "10.244.0.21",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.21"
+                    }
+                ],
+                "qosClass": "Guaranteed",
+                "resources": {
+                    "limits": {
+                        "cpu": "10850m",
+                        "memory": "32Mi"
+                    },
+                    "requests": {
+                        "cpu": "10850m",
+                        "memory": "32Mi"
+                    }
+                },
+                "startTime": "2026-12-05T14:59:24Z"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
+
+EXIT_CODE: 0

@@ -1,0 +1,35 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "low-priority",
+    "namespace": "lab5-scheduling"
+  },
+  "spec": {
+    "restartPolicy": "Never",
+    "terminationGracePeriodSeconds": 1,
+    "containers": [
+      {
+        "name": "sleep",
+        "image": "lab5-skills:local",
+        "imagePullPolicy": "Never",
+        "command": [
+          "python",
+          "-c",
+          "import time; time.sleep(1800)"
+        ],
+        "resources": {
+          "requests": {
+            "cpu": "10850m",
+            "memory": "32Mi"
+          },
+          "limits": {
+            "cpu": "10850m",
+            "memory": "32Mi"
+          }
+        }
+      }
+    ],
+    "priorityClassName": "lab5-low"
+  }
+}

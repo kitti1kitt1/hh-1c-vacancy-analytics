@@ -1,0 +1,22 @@
+COMMAND: kubectl --context kind-lab5 get pods -A -o wide
+NAMESPACE            NAME                                         READY   STATUS      RESTARTS   AGE     IP            NODE                 NOMINATED NODE   READINESS GATES
+kube-system          coredns-559f6c778d-4qvjv                     1/1     Running     0          6m45s   10.244.0.2    lab5-control-plane   <none>           <none>
+kube-system          coredns-559f6c778d-wxkf8                     1/1     Running     0          6m45s   10.244.0.4    lab5-control-plane   <none>           <none>
+kube-system          etcd-lab5-control-plane                      1/1     Running     0          6m52s   172.26.0.2    lab5-control-plane   <none>           <none>
+kube-system          kindnet-fwxs5                                1/1     Running     0          6m46s   172.26.0.2    lab5-control-plane   <none>           <none>
+kube-system          kube-apiserver-lab5-control-plane            1/1     Running     0          6m52s   172.26.0.2    lab5-control-plane   <none>           <none>
+kube-system          kube-controller-manager-lab5-control-plane   1/1     Running     0          6m52s   172.26.0.2    lab5-control-plane   <none>           <none>
+kube-system          kube-proxy-5dfnp                             1/1     Running     0          6m46s   172.26.0.2    lab5-control-plane   <none>           <none>
+kube-system          kube-scheduler-lab5-control-plane            1/1     Running     0          6m52s   172.26.0.2    lab5-control-plane   <none>           <none>
+lab5                 oom-64-nplgz                                 0/1     OOMKilled   0          2m7s    10.244.0.11   lab5-control-plane   <none>           <none>
+lab5                 parallel-0-5fr9k                             0/1     Completed   0          69s     10.244.0.13   lab5-control-plane   <none>           <none>
+lab5                 parallel-1-8bq5z                             0/1     Completed   0          69s     10.244.0.15   lab5-control-plane   <none>           <none>
+lab5                 parallel-2-d6ttt                             0/1     Completed   0          69s     10.244.0.14   lab5-control-plane   <none>           <none>
+lab5                 parallel-3-6b7kj                             0/1     Completed   0          69s     10.244.0.16   lab5-control-plane   <none>           <none>
+lab5                 profile-79qd7                                0/1     Completed   0          3m19s   10.244.0.10   lab5-control-plane   <none>           <none>
+lab5                 reduce-4k58w                                 0/1     Completed   0          46s     10.244.0.17   lab5-control-plane   <none>           <none>
+lab5                 rustfs-796c679b95-qmt54                      1/1     Running     0          5m53s   10.244.0.9    lab5-control-plane   <none>           <none>
+lab5                 tuned-kg9hs                                  0/1     Completed   0          2m3s    10.244.0.12   lab5-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-75f7fc7dc5-h5dnt      1/1     Running     0          6m45s   10.244.0.3    lab5-control-plane   <none>           <none>
+
+EXIT_CODE: 0

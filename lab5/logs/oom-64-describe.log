@@ -1,0 +1,225 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 describe pods
+Name:             oom-64-nplgz
+Namespace:        lab5
+Priority:         0
+Service Account:  default
+Node:             lab5-control-plane/172.26.0.2
+Start Time:       Sat, 05 Dec 2026 17:57:33 +0300
+Labels:           batch.kubernetes.io/controller-uid=7d264fdc-fa82-4cb9-a390-d6f8d91f3624
+                  batch.kubernetes.io/job-name=oom-64
+                  controller-uid=7d264fdc-fa82-4cb9-a390-d6f8d91f3624
+                  experiment=oom-64
+                  job-name=oom-64
+Annotations:      <none>
+Status:           Failed
+IP:               10.244.0.11
+IPs:
+  IP:           10.244.0.11
+Controlled By:  Job/oom-64
+Containers:
+  calculation:
+    Container ID:  containerd://bf0cc1620fb0d229aba649956e35d31a2e5393a4cb716e13873eb89d0f979ef6
+    Image:         lab5-skills:local
+    Image ID:      docker.io/library/import-2026-12-05@sha256:f1e61fa42286067a7cf0787e3f90d91000dc335f4e42f7494125cb0ae8f00330
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      original
+      --stack
+      20
+      --run
+      oom-64
+    State:          Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Sat, 05 Dec 2026 17:57:33 +0300
+      Finished:     Sat, 05 Dec 2026 17:57:34 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     1
+      memory:  64Mi
+    Requests:
+      cpu:     250m
+      memory:  64Mi
+    Environment Variables from:
+      s3-credentials  Secret  Optional: false
+    Environment:
+      RUSTFS_ENDPOINT:  http://rustfs.lab5.svc.cluster.local:9000
+      RUSTFS_BUCKET:    hh-lake
+      RUSTFS_OBJECT:    raw/it_vacancies_2024.csv
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-m8fxd (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-m8fxd:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             profile-79qd7
+Namespace:        lab5
+Priority:         0
+Service Account:  default
+Node:             lab5-control-plane/172.26.0.2
+Start Time:       Sat, 05 Dec 2026 17:56:22 +0300
+Labels:           batch.kubernetes.io/controller-uid=b899ee6b-633f-4025-a66a-b718295e2ccf
+                  batch.kubernetes.io/job-name=profile
+                  controller-uid=b899ee6b-633f-4025-a66a-b718295e2ccf
+                  experiment=profile
+                  job-name=profile
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.10
+IPs:
+  IP:           10.244.0.10
+Controlled By:  Job/profile
+Containers:
+  calculation:
+    Container ID:  containerd://419eca1fedcb8dca991f0bcae93d8ed0099d65820850f105804885b2db00ae7c
+    Image:         lab5-skills:local
+    Image ID:      docker.io/library/import-2026-12-05@sha256:f1e61fa42286067a7cf0787e3f90d91000dc335f4e42f7494125cb0ae8f00330
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      original
+      --stack
+      20
+      --run
+      profile
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sat, 05 Dec 2026 17:56:23 +0300
+      Finished:     Sat, 05 Dec 2026 17:57:25 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     1
+      memory:  768Mi
+    Requests:
+      cpu:     250m
+      memory:  128Mi
+    Environment Variables from:
+      s3-credentials  Secret  Optional: false
+    Environment:
+      RUSTFS_ENDPOINT:  http://rustfs.lab5.svc.cluster.local:9000
+      RUSTFS_BUCKET:    hh-lake
+      RUSTFS_OBJECT:    raw/it_vacancies_2024.csv
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-mgn4z (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-mgn4z:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             rustfs-796c679b95-qmt54
+Namespace:        lab5
+Priority:         0
+Service Account:  default
+Node:             lab5-control-plane/172.26.0.2
+Start Time:       Sat, 05 Dec 2026 17:53:54 +0300
+Labels:           app=rustfs
+                  pod-template-hash=796c679b95
+Annotations:      <none>
+Status:           Running
+IP:               10.244.0.9
+IPs:
+  IP:           10.244.0.9
+Controlled By:  ReplicaSet/rustfs-796c679b95
+Containers:
+  rustfs:
+    Container ID:   containerd://be46810f40811f1ed59a607f6bf8ef563aefd45e746bc4b617a2e5a9a4a2d695
+    Image:          rustfs/rustfs:latest
+    Image ID:       docker.io/rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c
+    Ports:          9000/TCP, 9001/TCP
+    Host Ports:     0/TCP, 0/TCP
+    State:          Running
+      Started:      Sat, 05 Dec 2026 17:54:32 +0300
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     2
+      memory:  2Gi
+    Requests:
+      cpu:      100m
+      memory:   256Mi
+    Readiness:  tcp-socket :9000 delay=10s timeout=1s period=5s #success=1 #failure=3
+    Environment Variables from:
+      s3-credentials  Secret  Optional: false
+    Environment:
+      RUSTFS_ADDRESS:                   0.0.0.0:9000
+      RUSTFS_CONSOLE_ADDRESS:           0.0.0.0:9001
+      RUSTFS_CONSOLE_ENABLE:            true
+      RUSTFS_VOLUMES:                   /data/disk{1...4}
+      RUSTFS_UNSAFE_BYPASS_DISK_CHECK:  true
+    Mounts:
+      /data/disk1 from d1 (rw)
+      /data/disk2 from d2 (rw)
+      /data/disk3 from d3 (rw)
+      /data/disk4 from d4 (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-npmgn (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  d1:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  rustfs-disk1
+    ReadOnly:   false
+  d2:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  rustfs-disk2
+    ReadOnly:   false
+  d3:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  rustfs-disk3
+    ReadOnly:   false
+  d4:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  rustfs-disk4
+    ReadOnly:   false
+  kube-api-access-npmgn:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+EXIT_CODE: 0

@@ -1,0 +1,4 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-scheduling delete pod cpu-blocker --wait=true
+pod "cpu-blocker" deleted from lab5-scheduling namespace
+
+EXIT_CODE: 0

@@ -1,0 +1,140 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 get jobs -o json
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"name\":\"profile\",\"namespace\":\"lab5\"},\"spec\":{\"activeDeadlineSeconds\":900,\"backoffLimit\":0,\"template\":{\"metadata\":{\"labels\":{\"experiment\":\"profile\"}},\"spec\":{\"containers\":[{\"args\":[\"original\",\"--stack\",\"20\",\"--run\",\"profile\"],\"env\":[{\"name\":\"RUSTFS_ENDPOINT\",\"value\":\"http://rustfs.lab5.svc.cluster.local:9000\"},{\"name\":\"RUSTFS_BUCKET\",\"value\":\"hh-lake\"},{\"name\":\"RUSTFS_OBJECT\",\"value\":\"raw/it_vacancies_2024.csv\"}],\"envFrom\":[{\"secretRef\":{\"name\":\"s3-credentials\"}}],\"image\":\"lab5-skills:local\",\"imagePullPolicy\":\"Never\",\"name\":\"calculation\",\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"768Mi\"},\"requests\":{\"cpu\":\"250m\",\"memory\":\"128Mi\"}}}],\"restartPolicy\":\"Never\"}}}}\n"
+                },
+                "creationTimestamp": "2026-12-05T14:56:21Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "b899ee6b-633f-4025-a66a-b718295e2ccf",
+                    "batch.kubernetes.io/job-name": "profile",
+                    "controller-uid": "b899ee6b-633f-4025-a66a-b718295e2ccf",
+                    "experiment": "profile",
+                    "job-name": "profile"
+                },
+                "name": "profile",
+                "namespace": "lab5",
+                "resourceVersion": "1043",
+                "uid": "b899ee6b-633f-4025-a66a-b718295e2ccf"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 900,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "b899ee6b-633f-4025-a66a-b718295e2ccf"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "b899ee6b-633f-4025-a66a-b718295e2ccf",
+                            "batch.kubernetes.io/job-name": "profile",
+                            "controller-uid": "b899ee6b-633f-4025-a66a-b718295e2ccf",
+                            "experiment": "profile",
+                            "job-name": "profile"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "original",
+                                    "--stack",
+                                    "20",
+                                    "--run",
+                                    "profile"
+                                ],
+                                "env": [
+                                    {
+                                        "name": "RUSTFS_ENDPOINT",
+                                        "value": "http://rustfs.lab5.svc.cluster.local:9000"
+                                    },
+                                    {
+                                        "name": "RUSTFS_BUCKET",
+                                        "value": "hh-lake"
+                                    },
+                                    {
+                                        "name": "RUSTFS_OBJECT",
+                                        "value": "raw/it_vacancies_2024.csv"
+                                    }
+                                ],
+                                "envFrom": [
+                                    {
+                                        "secretRef": {
+                                            "name": "s3-credentials"
+                                        }
+                                    }
+                                ],
+                                "image": "lab5-skills:local",
+                                "imagePullPolicy": "Never",
+                                "name": "calculation",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "1",
+                                        "memory": "768Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "250m",
+                                        "memory": "128Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-05T14:57:27Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-05T14:57:27Z",
+                        "lastTransitionTime": "2026-12-05T14:57:27Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-05T14:57:28Z",
+                        "lastTransitionTime": "2026-12-05T14:57:28Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-05T14:56:21Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
+
+EXIT_CODE: 0

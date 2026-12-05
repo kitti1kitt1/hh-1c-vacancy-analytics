@@ -1,0 +1,4 @@
+COMMAND: kubectl --context kind-lab5 apply -f C:\Users\evoro\Documents\Codex\2026-12-05\yarn-mesos-x20-x43e-kubernetes-scheduling\outputs\lab5\k8s\quota-rejected.yaml
+Error from server (Forbidden): error when creating "C:\\Users\\evoro\\Documents\\Codex\\2026-12-05\\yarn-mesos-x20-x43e-kubernetes-scheduling\\outputs\\lab5\\k8s\\quota-rejected.yaml": pods "quota-rejected" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=600m, used: requests.cpu=600m, limited: requests.cpu=1
+
+EXIT_CODE: 1

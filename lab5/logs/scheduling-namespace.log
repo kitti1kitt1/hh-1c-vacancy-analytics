@@ -1,0 +1,4 @@
+COMMAND: kubectl --context kind-lab5 create namespace lab5-scheduling
+namespace/lab5-scheduling created
+
+EXIT_CODE: 0

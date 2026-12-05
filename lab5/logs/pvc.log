@@ -1,0 +1,8 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 get pvc -o wide
+NAME           STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+rustfs-disk1   Bound    pvc-c521c2ae-fc7f-4a9f-a495-73a8518b4ff9   3Gi        RWO            standard       <unset>                 55s   Filesystem
+rustfs-disk2   Bound    pvc-f487be57-3928-4ffa-a05a-588b34df167c   3Gi        RWO            standard       <unset>                 55s   Filesystem
+rustfs-disk3   Bound    pvc-1165331e-9eb9-4f6e-b740-a39471405770   3Gi        RWO            standard       <unset>                 55s   Filesystem
+rustfs-disk4   Bound    pvc-dca75da0-c646-4871-896f-53664e11610e   3Gi        RWO            standard       <unset>                 55s   Filesystem
+
+EXIT_CODE: 0

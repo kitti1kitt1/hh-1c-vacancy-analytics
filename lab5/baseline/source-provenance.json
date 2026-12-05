@@ -1,0 +1,31 @@
+{
+  "lab3_commit": "c163903f6dbe6cc797d0c8fac98d7027dfc258d2",
+  "files": {
+    "hh_analytics/common.py": {
+      "lab3_local": "7f007950a3e7edc833f1d87a23a3cc651bc1199c0e3c9582638b780405bd16a6",
+      "lab5": "7f007950a3e7edc833f1d87a23a3cc651bc1199c0e3c9582638b780405bd16a6",
+      "lab3_github": "6010327ace67e3c4cf80a60a077b98f16a8b2778416e867bb24fc4b0312314b9",
+      "lab5_lf_sha256": "7f007950a3e7edc833f1d87a23a3cc651bc1199c0e3c9582638b780405bd16a6",
+      "github_lf_sha256": "7f007950a3e7edc833f1d87a23a3cc651bc1199c0e3c9582638b780405bd16a6",
+      "matches_github_ignoring_crlf": true
+    },
+    "hh_analytics/mapreduce.py": {
+      "lab3_local": "3c3f94e4c3f747aa82b0db601fb11e02746770f04378a3aa6a4a8e53d3e899b5",
+      "lab5": "3c3f94e4c3f747aa82b0db601fb11e02746770f04378a3aa6a4a8e53d3e899b5",
+      "lab3_github": "d307a06b2ec4cfc102624bb1de9d7eb30ba21b9447779861d43e2334293e513c",
+      "lab5_lf_sha256": "3c3f94e4c3f747aa82b0db601fb11e02746770f04378a3aa6a4a8e53d3e899b5",
+      "github_lf_sha256": "3c3f94e4c3f747aa82b0db601fb11e02746770f04378a3aa6a4a8e53d3e899b5",
+      "matches_github_ignoring_crlf": true
+    },
+    "schema.json": {
+      "lab3_local": "20d6adcd66e144b7e1cf6a39435dc2b11fb5d3ac41c98fa01ad8cdfe0f6afa60",
+      "lab5": "20d6adcd66e144b7e1cf6a39435dc2b11fb5d3ac41c98fa01ad8cdfe0f6afa60",
+      "lab3_github": "f1774b8372c71d444a16a682077acefbb2727872aeaae78f6add10f7a74ea3a4",
+      "lab5_lf_sha256": "20d6adcd66e144b7e1cf6a39435dc2b11fb5d3ac41c98fa01ad8cdfe0f6afa60",
+      "github_lf_sha256": "20d6adcd66e144b7e1cf6a39435dc2b11fb5d3ac41c98fa01ad8cdfe0f6afa60",
+      "matches_github_ignoring_crlf": true
+    }
+  },
+  "original_tests": "7 passed",
+  "historical_s3_results": "s3://hh-lake/results/mapreduce/stack_20/"
+}

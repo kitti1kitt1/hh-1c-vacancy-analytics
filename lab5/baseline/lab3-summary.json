@@ -1,0 +1,17 @@
+{
+  "input_rows": 229388,
+  "selected_vacancies": 21089,
+  "vacancies_with_skills": 13557,
+  "single_occurrences": 74188,
+  "pair_occurrences": 243660,
+  "triple_occurrences": 656624,
+  "retried_chunks": 0,
+  "mapper_chunks": 918,
+  "s3_content_length": 847619384,
+  "s3_etag": "\"be9c1b4b3f57ff0e9771004c2a5fe78b-51\"",
+  "calculation_seconds": 51.683,
+  "distinct_1": 2505,
+  "distinct_2": 32840,
+  "distinct_3": 176878,
+  "stack_size": 20
+}

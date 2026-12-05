@@ -1,0 +1,65 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-scheduling describe pods
+Name:             cpu-waiter
+Namespace:        lab5-scheduling
+Priority:         0
+Service Account:  default
+Node:             lab5-control-plane/172.26.0.2
+Start Time:       Sat, 05 Dec 2026 17:59:10 +0300
+Labels:           <none>
+Annotations:      <none>
+Status:           Running
+IP:               10.244.0.19
+IPs:
+  IP:  10.244.0.19
+Containers:
+  sleep:
+    Container ID:  containerd://706dcdf39801c861e07296653fca5e5fbb4c9cd9cf83cd89793698de6894d2d1
+    Image:         lab5-skills:local
+    Image ID:      docker.io/library/import-2026-12-05@sha256:f1e61fa42286067a7cf0787e3f90d91000dc335f4e42f7494125cb0ae8f00330
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -c
+      import time; time.sleep(1800)
+    State:          Running
+      Started:      Sat, 05 Dec 2026 17:59:10 +0300
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  32Mi
+    Requests:
+      cpu:        500m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-sl9sf (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-sl9sf:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Guaranteed
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age   From               Message
+  ----     ------            ----  ----               -------
+  Warning  FailedScheduling  7s    default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  Normal   Scheduled         4s    default-scheduler  Successfully assigned lab5-scheduling/cpu-waiter to lab5-control-plane
+  Normal   Pulled            4s    kubelet            spec.containers{sleep}: Container image "lab5-skills:local" already present on machine and can be accessed by the pod
+  Normal   Created           4s    kubelet            spec.containers{sleep}: Container created
+  Normal   Started           4s    kubelet            spec.containers{sleep}: Container started
+
+EXIT_CODE: 0

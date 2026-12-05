@@ -1,0 +1,66 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-scheduling describe pods
+Name:                 high-priority
+Namespace:            lab5-scheduling
+Priority:             1000
+Priority Class Name:  lab5-high
+Service Account:      default
+Node:                 lab5-control-plane/172.26.0.2
+Start Time:           Sat, 05 Dec 2026 17:59:24 +0300
+Labels:               <none>
+Annotations:          <none>
+Status:               Running
+IP:                   10.244.0.21
+IPs:
+  IP:  10.244.0.21
+Containers:
+  sleep:
+    Container ID:  containerd://2283ad5bf3c3d60817810dfecb76f4ee9f556e610e0fc98f8330537d14f9d7fc
+    Image:         lab5-skills:local
+    Image ID:      docker.io/library/import-2026-12-05@sha256:f1e61fa42286067a7cf0787e3f90d91000dc335f4e42f7494125cb0ae8f00330
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -c
+      import time; time.sleep(1800)
+    State:          Running
+      Started:      Sat, 05 Dec 2026 17:59:24 +0300
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     10850m
+      memory:  32Mi
+    Requests:
+      cpu:        10850m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-vmhpb (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-vmhpb:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Guaranteed
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age   From               Message
+  ----     ------            ----  ----               -------
+  Warning  FailedScheduling  7s    default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node lab5-control-plane, preempting 1 victims
+  Normal   Scheduled         5s    default-scheduler  Successfully assigned lab5-scheduling/high-priority to lab5-control-plane
+  Normal   Pulled            4s    kubelet            spec.containers{sleep}: Container image "lab5-skills:local" already present on machine and can be accessed by the pod
+  Normal   Created           4s    kubelet            spec.containers{sleep}: Container created
+  Normal   Started           4s    kubelet            spec.containers{sleep}: Container started
+
+EXIT_CODE: 0

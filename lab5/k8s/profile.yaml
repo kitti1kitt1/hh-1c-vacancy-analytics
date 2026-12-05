@@ -1,0 +1,67 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "profile",
+    "namespace": "lab5"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "activeDeadlineSeconds": 900,
+    "template": {
+      "metadata": {
+        "labels": {
+          "experiment": "profile"
+        }
+      },
+      "spec": {
+        "restartPolicy": "Never",
+        "containers": [
+          {
+            "name": "calculation",
+            "image": "lab5-skills:local",
+            "imagePullPolicy": "Never",
+            "args": [
+              "original",
+              "--stack",
+              "20",
+              "--run",
+              "profile"
+            ],
+            "envFrom": [
+              {
+                "secretRef": {
+                  "name": "s3-credentials"
+                }
+              }
+            ],
+            "env": [
+              {
+                "name": "RUSTFS_ENDPOINT",
+                "value": "http://rustfs.lab5.svc.cluster.local:9000"
+              },
+              {
+                "name": "RUSTFS_BUCKET",
+                "value": "hh-lake"
+              },
+              {
+                "name": "RUSTFS_OBJECT",
+                "value": "raw/it_vacancies_2024.csv"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "250m",
+                "memory": "128Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "768Mi"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

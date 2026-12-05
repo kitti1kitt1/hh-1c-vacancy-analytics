@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!requirements.txt
+!schema.json
+!worker.py
+!hh_analytics/
+!hh_analytics/*.py

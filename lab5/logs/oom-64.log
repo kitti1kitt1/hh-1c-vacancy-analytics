@@ -1,0 +1,4 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 logs job/oom-64 --all-containers=true
+LAB5 worker started
+
+EXIT_CODE: 0

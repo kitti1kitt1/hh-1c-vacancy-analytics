@@ -1,0 +1,925 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 get events -o json
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:56:22Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "profile-79qd7",
+                "namespace": "lab5",
+                "resourceVersion": "933",
+                "uid": "066654f6-1ea9-4c5b-9672-0cb56350b059"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:56:22Z",
+            "message": "Successfully assigned lab5/profile-79qd7 to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:56:22Z",
+                "name": "profile-79qd7.18ee6363e660b433",
+                "namespace": "lab5",
+                "resourceVersion": "937",
+                "uid": "1173b97d-d9a8-492e-8026-d1841be26d17"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:56:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{calculation}",
+                "kind": "Pod",
+                "name": "profile-79qd7",
+                "namespace": "lab5",
+                "resourceVersion": "936",
+                "uid": "066654f6-1ea9-4c5b-9672-0cb56350b059"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:56:23Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:56:23Z",
+                "name": "profile-79qd7.18ee63643767326a",
+                "namespace": "lab5",
+                "resourceVersion": "942",
+                "uid": "68f53f8a-624f-4bd9-99a6-e373c9a2182d"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:56:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{calculation}",
+                "kind": "Pod",
+                "name": "profile-79qd7",
+                "namespace": "lab5",
+                "resourceVersion": "936",
+                "uid": "066654f6-1ea9-4c5b-9672-0cb56350b059"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:56:23Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:56:23Z",
+                "name": "profile-79qd7.18ee63643be89684",
+                "namespace": "lab5",
+                "resourceVersion": "944",
+                "uid": "4422fd7a-1156-4c3c-8c58-908b0f97e5e7"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:56:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{calculation}",
+                "kind": "Pod",
+                "name": "profile-79qd7",
+                "namespace": "lab5",
+                "resourceVersion": "936",
+                "uid": "066654f6-1ea9-4c5b-9672-0cb56350b059"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:56:23Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:56:23Z",
+                "name": "profile-79qd7.18ee636449ac0e4f",
+                "namespace": "lab5",
+                "resourceVersion": "945",
+                "uid": "630216dc-ddba-41e1-90cb-36cdd12bbca2"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:56:21Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "profile",
+                "namespace": "lab5",
+                "resourceVersion": "932",
+                "uid": "b899ee6b-633f-4025-a66a-b718295e2ccf"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:56:21Z",
+            "message": "Created pod: profile-79qd7",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:56:21Z",
+                "name": "profile.18ee6363dedab5c1",
+                "namespace": "lab5",
+                "resourceVersion": "934",
+                "uid": "43c8d242-f0f5-4104-ae9a-dcbed8c0ef49"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:57:28Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "profile",
+                "namespace": "lab5",
+                "resourceVersion": "1041",
+                "uid": "b899ee6b-633f-4025-a66a-b718295e2ccf"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:57:28Z",
+            "message": "Job completed",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:57:28Z",
+                "name": "profile.18ee637341141d0c",
+                "namespace": "lab5",
+                "resourceVersion": "1044",
+                "uid": "8c669d00-b0c3-4c30-a00c-ef36c7f05335"
+            },
+            "reason": "Completed",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "rustfs-796c679b95-qmt54",
+                "namespace": "lab5",
+                "resourceVersion": "601",
+                "uid": "443c6283-88b8-42a7-a7d8-102aea12929c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:54Z",
+            "message": "Successfully assigned lab5/rustfs-796c679b95-qmt54 to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:54Z",
+                "name": "rustfs-796c679b95-qmt54.18ee634189781fc3",
+                "namespace": "lab5",
+                "resourceVersion": "710",
+                "uid": "51835e6a-80ba-4822-8867-e0f3dda96f49"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{rustfs}",
+                "kind": "Pod",
+                "name": "rustfs-796c679b95-qmt54",
+                "namespace": "lab5",
+                "resourceVersion": "709",
+                "uid": "443c6283-88b8-42a7-a7d8-102aea12929c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:54Z",
+            "message": "Pulling image \"rustfs/rustfs:latest\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:54Z",
+                "name": "rustfs-796c679b95-qmt54.18ee6341a46cf145",
+                "namespace": "lab5",
+                "resourceVersion": "713",
+                "uid": "bdca85a8-6e6a-443b-89cc-71f575befc8d"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:54:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{rustfs}",
+                "kind": "Pod",
+                "name": "rustfs-796c679b95-qmt54",
+                "namespace": "lab5",
+                "resourceVersion": "709",
+                "uid": "443c6283-88b8-42a7-a7d8-102aea12929c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:54:31Z",
+            "message": "Successfully pulled image \"rustfs/rustfs:latest\" in 37.045s (37.045s including waiting). Image size: 139378235 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:54:31Z",
+                "name": "rustfs-796c679b95-qmt54.18ee634a446dc86f",
+                "namespace": "lab5",
+                "resourceVersion": "768",
+                "uid": "1a3b5310-1af7-40b7-aab2-cf9b38dd2ced"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:54:32Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{rustfs}",
+                "kind": "Pod",
+                "name": "rustfs-796c679b95-qmt54",
+                "namespace": "lab5",
+                "resourceVersion": "709",
+                "uid": "443c6283-88b8-42a7-a7d8-102aea12929c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:54:32Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:54:32Z",
+                "name": "rustfs-796c679b95-qmt54.18ee634a471fe150",
+                "namespace": "lab5",
+                "resourceVersion": "769",
+                "uid": "93c24b2b-c53b-45ae-833d-f879fa58a9f3"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:54:32Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{rustfs}",
+                "kind": "Pod",
+                "name": "rustfs-796c679b95-qmt54",
+                "namespace": "lab5",
+                "resourceVersion": "709",
+                "uid": "443c6283-88b8-42a7-a7d8-102aea12929c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:54:32Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:54:32Z",
+                "name": "rustfs-796c679b95-qmt54.18ee634a4f22a380",
+                "namespace": "lab5",
+                "resourceVersion": "770",
+                "uid": "428950a9-ab14-4844-bfbf-89677c9348b3"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "rustfs-796c679b95",
+                "namespace": "lab5",
+                "resourceVersion": "598",
+                "uid": "44f77a40-dfbc-4b31-aff9-c0133bdb984d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Created pod: rustfs-796c679b95-qmt54",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-796c679b95.18ee633fe3f4040f",
+                "namespace": "lab5",
+                "resourceVersion": "603",
+                "uid": "9f4d51a7-00e0-4896-8efe-683c8b4db20b"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk1",
+                "namespace": "lab5",
+                "resourceVersion": "589",
+                "uid": "c521c2ae-fc7f-4a9f-a495-73a8518b4ff9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "waiting for first consumer to be created before binding",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk1.18ee633fde821511",
+                "namespace": "lab5",
+                "resourceVersion": "590",
+                "uid": "459f1347-5386-4817-8b0d-a092b055170c"
+            },
+            "reason": "WaitForFirstConsumer",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk1",
+                "namespace": "lab5",
+                "resourceVersion": "614",
+                "uid": "c521c2ae-fc7f-4a9f-a495-73a8518b4ff9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk1.18ee633fe6ce113f",
+                "namespace": "lab5",
+                "resourceVersion": "617",
+                "uid": "b4823c4b-d75b-43a9-9e25-30667d03ba22"
+            },
+            "reason": "ExternalProvisioning",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk1",
+                "namespace": "lab5",
+                "resourceVersion": "614",
+                "uid": "c521c2ae-fc7f-4a9f-a495-73a8518b4ff9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "External provisioner is provisioning volume for claim \"lab5/rustfs-disk1\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk1.18ee633fe73d54e0",
+                "namespace": "lab5",
+                "resourceVersion": "620",
+                "uid": "e25f0e46-fa2b-4cf2-9f04-01a8bad3d5f5"
+            },
+            "reason": "Provisioning",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk1",
+                "namespace": "lab5",
+                "resourceVersion": "614",
+                "uid": "c521c2ae-fc7f-4a9f-a495-73a8518b4ff9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:53Z",
+            "message": "Successfully provisioned volume pvc-c521c2ae-fc7f-4a9f-a495-73a8518b4ff9",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:53Z",
+                "name": "rustfs-disk1.18ee634135705d9d",
+                "namespace": "lab5",
+                "resourceVersion": "706",
+                "uid": "b5a6a3bc-0ad4-45da-ac4b-e164904613b2"
+            },
+            "reason": "ProvisioningSucceeded",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk2",
+                "namespace": "lab5",
+                "resourceVersion": "591",
+                "uid": "f487be57-3928-4ffa-a05a-588b34df167c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "waiting for first consumer to be created before binding",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk2.18ee633fdf80864b",
+                "namespace": "lab5",
+                "resourceVersion": "592",
+                "uid": "34e896bb-7b48-49a8-9296-bc5cb1150174"
+            },
+            "reason": "WaitForFirstConsumer",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk2",
+                "namespace": "lab5",
+                "resourceVersion": "616",
+                "uid": "f487be57-3928-4ffa-a05a-588b34df167c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk2.18ee633fe75004cb",
+                "namespace": "lab5",
+                "resourceVersion": "625",
+                "uid": "fc1519b4-9c81-42cd-a843-bbf269f9ba00"
+            },
+            "reason": "ExternalProvisioning",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk2",
+                "namespace": "lab5",
+                "resourceVersion": "616",
+                "uid": "f487be57-3928-4ffa-a05a-588b34df167c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "External provisioner is provisioning volume for claim \"lab5/rustfs-disk2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk2.18ee633fe7ef7b9c",
+                "namespace": "lab5",
+                "resourceVersion": "627",
+                "uid": "4efd3f46-7b59-450e-aa6b-c55edbaa7553"
+            },
+            "reason": "Provisioning",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk2",
+                "namespace": "lab5",
+                "resourceVersion": "616",
+                "uid": "f487be57-3928-4ffa-a05a-588b34df167c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:53Z",
+            "message": "Successfully provisioned volume pvc-f487be57-3928-4ffa-a05a-588b34df167c",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:53Z",
+                "name": "rustfs-disk2.18ee63414cf64f81",
+                "namespace": "lab5",
+                "resourceVersion": "707",
+                "uid": "bbd0e90a-7878-4271-a533-b9b7d028e202"
+            },
+            "reason": "ProvisioningSucceeded",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk3",
+                "namespace": "lab5",
+                "resourceVersion": "593",
+                "uid": "1165331e-9eb9-4f6e-b740-a39471405770"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "waiting for first consumer to be created before binding",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk3.18ee633fe05b0e75",
+                "namespace": "lab5",
+                "resourceVersion": "594",
+                "uid": "224d7fb3-e91e-43ee-817c-d8ab17a8c284"
+            },
+            "reason": "WaitForFirstConsumer",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk3",
+                "namespace": "lab5",
+                "resourceVersion": "618",
+                "uid": "1165331e-9eb9-4f6e-b740-a39471405770"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk3.18ee633fe7b0cef8",
+                "namespace": "lab5",
+                "resourceVersion": "628",
+                "uid": "20a55d94-8be0-47a7-b4e8-c982ae565053"
+            },
+            "reason": "ExternalProvisioning",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk3",
+                "namespace": "lab5",
+                "resourceVersion": "618",
+                "uid": "1165331e-9eb9-4f6e-b740-a39471405770"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "External provisioner is provisioning volume for claim \"lab5/rustfs-disk3\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk3.18ee633fe7f4d2de",
+                "namespace": "lab5",
+                "resourceVersion": "635",
+                "uid": "0ee1c7ff-a044-48c5-99af-823c16b8280d"
+            },
+            "reason": "Provisioning",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:50Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk3",
+                "namespace": "lab5",
+                "resourceVersion": "618",
+                "uid": "1165331e-9eb9-4f6e-b740-a39471405770"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:50Z",
+            "message": "Successfully provisioned volume pvc-1165331e-9eb9-4f6e-b740-a39471405770",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:50Z",
+                "name": "rustfs-disk3.18ee6340a5dc85f9",
+                "namespace": "lab5",
+                "resourceVersion": "681",
+                "uid": "5fa5e406-ce90-4f3d-b78d-7dbf6076f6d2"
+            },
+            "reason": "ProvisioningSucceeded",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk4",
+                "namespace": "lab5",
+                "resourceVersion": "595",
+                "uid": "dca75da0-c646-4871-896f-53664e11610e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "waiting for first consumer to be created before binding",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk4.18ee633fe1547c6b",
+                "namespace": "lab5",
+                "resourceVersion": "596",
+                "uid": "5010a068-9e69-4a8c-912b-c7fd2c5e7ac1"
+            },
+            "reason": "WaitForFirstConsumer",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk4",
+                "namespace": "lab5",
+                "resourceVersion": "624",
+                "uid": "dca75da0-c646-4871-896f-53664e11610e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs-disk4.18ee633fe8f8bb71",
+                "namespace": "lab5",
+                "resourceVersion": "630",
+                "uid": "8e97337e-bdd5-4e66-969b-01562019b7a2"
+            },
+            "reason": "ExternalProvisioning",
+            "reportingComponent": "persistentvolume-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "persistentvolume-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk4",
+                "namespace": "lab5",
+                "resourceVersion": "624",
+                "uid": "dca75da0-c646-4871-896f-53664e11610e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "External provisioner is provisioning volume for claim \"lab5/rustfs-disk4\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:48Z",
+                "name": "rustfs-disk4.18ee633ff301c266",
+                "namespace": "lab5",
+                "resourceVersion": "646",
+                "uid": "0a4f2150-0e28-4c7f-aa9e-10635ccd28e6"
+            },
+            "reason": "Provisioning",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:52Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "PersistentVolumeClaim",
+                "name": "rustfs-disk4",
+                "namespace": "lab5",
+                "resourceVersion": "624",
+                "uid": "dca75da0-c646-4871-896f-53664e11610e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:52Z",
+            "message": "Successfully provisioned volume pvc-dca75da0-c646-4871-896f-53664e11610e",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:53Z",
+                "name": "rustfs-disk4.18ee63411d7c728a",
+                "namespace": "lab5",
+                "resourceVersion": "700",
+                "uid": "c5dee606-68af-4e67-ae09-914c4f1c97c8"
+            },
+            "reason": "ProvisioningSucceeded",
+            "reportingComponent": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969",
+            "reportingInstance": "",
+            "source": {
+                "component": "rancher.io/local-path_local-path-provisioner-75f7fc7dc5-h5dnt_edca7156-419d-4d07-b9e0-f97ad2dfc969"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:53:47Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "rustfs",
+                "namespace": "lab5",
+                "resourceVersion": "597",
+                "uid": "75ddd32c-19b4-4346-923a-0e2b9e6bb464"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:53:47Z",
+            "message": "Scaled up replica set rustfs-796c679b95 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:53:47Z",
+                "name": "rustfs.18ee633fe327249a",
+                "namespace": "lab5",
+                "resourceVersion": "599",
+                "uid": "6faaa16b-4e28-4eed-ad12-a0081f813dbb"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
+
+EXIT_CODE: 0

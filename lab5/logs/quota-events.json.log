@@ -1,0 +1,142 @@
+COMMAND: kubectl --context kind-lab5 -n lab5-quota get events -o json
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:32Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "quota-first",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1421",
+                "uid": "76bd93c3-00be-4718-9ed6-cbb4581570e9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:32Z",
+            "message": "Successfully assigned lab5-quota/quota-first to lab5-control-plane",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:32Z",
+                "name": "quota-first.18ee63903c109756",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1423",
+                "uid": "68309641-7ade-44df-89e4-69cceb08f479"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:33Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "quota-first",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1422",
+                "uid": "76bd93c3-00be-4718-9ed6-cbb4581570e9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:33Z",
+            "message": "Container image \"lab5-skills:local\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:33Z",
+                "name": "quota-first.18ee63905a36b2d2",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1425",
+                "uid": "6e6e7466-c1e2-492e-93bc-d265a2368e5f"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:33Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "quota-first",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1422",
+                "uid": "76bd93c3-00be-4718-9ed6-cbb4581570e9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:33Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:33Z",
+                "name": "quota-first.18ee63905c178b4d",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1427",
+                "uid": "3f81d830-d666-4c01-a24f-15f1574811a7"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-05T14:59:33Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{sleep}",
+                "kind": "Pod",
+                "name": "quota-first",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1422",
+                "uid": "76bd93c3-00be-4718-9ed6-cbb4581570e9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-05T14:59:33Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-05T14:59:33Z",
+                "name": "quota-first.18ee639061e85938",
+                "namespace": "lab5-quota",
+                "resourceVersion": "1428",
+                "uid": "c8673911-3549-415b-95a7-37e5c3d3953a"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lab5-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "lab5-control-plane"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
+
+EXIT_CODE: 0

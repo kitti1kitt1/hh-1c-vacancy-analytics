@@ -1,0 +1,5 @@
+COMMAND: kubectl --context kind-lab5 get nodes -o wide
+NAME                 STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+lab5-control-plane   Ready    control-plane   23s   v1.37.0   172.26.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.58.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+
+EXIT_CODE: 0

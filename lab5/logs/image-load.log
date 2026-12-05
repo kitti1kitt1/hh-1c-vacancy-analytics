@@ -1,0 +1,4 @@
+COMMAND: C:\Users\evoro\Documents\Codex\2026-12-05\yarn-mesos-x20-x43e-kubernetes-scheduling\work\kind.exe load docker-image lab5-skills:local --name lab5
+Image: "lab5-skills:local" with ID "sha256:ba3e31e8322ec590181f30588d839af575d66872eda07c2dc3499f23c015a495" not yet present on node "lab5-control-plane", loading...
+
+EXIT_CODE: 0

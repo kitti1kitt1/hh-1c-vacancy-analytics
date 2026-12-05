@@ -1,0 +1,16 @@
+{
+  "index": 3,
+  "input_rows": 57347,
+  "selected_vacancies": 5313,
+  "distinct_pairs": 15220,
+  "seconds": 14.344,
+  "memory": {
+    "self_maxrss_kib": 60720,
+    "children_maxrss_kib": 11072,
+    "memory.peak": 57405440,
+    "memory.current": 53198848,
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "source_key": "lab5/input/part-003.csv",
+  "stack_size": 20
+}

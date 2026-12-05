@@ -1,0 +1,277 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-05T17:51:02+0300",
+  "stack": 20,
+  "parts": 4,
+  "completed": [
+    "cluster-and-image",
+    "s3-migration-and-partitioning",
+    "oom-and-measured-limit",
+    "parallel-and-full-verification",
+    "cpu-pending-and-release",
+    "priority-preemption",
+    "namespace-quota"
+  ],
+  "rustfs_image": "docker.io/rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c",
+  "dataset": {
+    "path": "D:\\hh_1c_hw\\hh_1c_hw\\it_vacancies_2024.csv",
+    "bytes": 847619384,
+    "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+    "s3_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65"
+  },
+  "lab2_migration": [
+    {
+      "name": "it_vacancies.csv",
+      "bytes": 6222567,
+      "sha256": "5fc2045b3e805899e18510d0814d2a3d3e8115860aa953a2057ceaa4cb0c9ea1",
+      "s3_sha256": "5fc2045b3e805899e18510d0814d2a3d3e8115860aa953a2057ceaa4cb0c9ea1"
+    },
+    {
+      "name": "vacancies_1.json",
+      "bytes": 171670,
+      "sha256": "b45f2dbbae61df5af8fe61f784f65f865e98a72b9b3da65fc84355c0de15abbb",
+      "s3_sha256": "b45f2dbbae61df5af8fe61f784f65f865e98a72b9b3da65fc84355c0de15abbb"
+    },
+    {
+      "name": "vacancies_2.json",
+      "bytes": 175753,
+      "sha256": "c4a3025d6b48b426b676cc7d3923145faf81b558a508e6f0d528fc4d5b62674d",
+      "s3_sha256": "c4a3025d6b48b426b676cc7d3923145faf81b558a508e6f0d528fc4d5b62674d"
+    },
+    {
+      "name": "vacancies_3.json",
+      "bytes": 172085,
+      "sha256": "617308376df597c32004083a5522e1c7417052baa63eb24e922fdf5055e32a15",
+      "s3_sha256": "617308376df597c32004083a5522e1c7417052baa63eb24e922fdf5055e32a15"
+    }
+  ],
+  "partition_rows": [
+    57347,
+    57347,
+    57347,
+    57347
+  ],
+  "profile": {
+    "input_rows": 229388,
+    "selected_vacancies": 21089,
+    "vacancies_with_skills": 13557,
+    "single_occurrences": 74188,
+    "pair_occurrences": 243660,
+    "triple_occurrences": 656624,
+    "retried_chunks": 0,
+    "mapper_chunks": 918,
+    "s3_content_length": 847619384,
+    "s3_etag": "\"be9c1b4b3f57ff0e9771004c2a5fe78b-51\"",
+    "calculation_seconds": 57.557,
+    "distinct_1": 2505,
+    "distinct_2": 32840,
+    "distinct_3": 176878,
+    "stack_size": 20,
+    "memory": {
+      "self_maxrss_kib": 85584,
+      "children_maxrss_kib": 48108,
+      "memory.peak": 175394816,
+      "memory.current": 94044160,
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+    }
+  },
+  "memory_limit_mib": 224,
+  "memory_formula": "ceil(1.25 * cgroup memory.peak / MiB / 32) * 32; minimum 128 MiB",
+  "oom": {
+    "limit_mib": 64,
+    "terminated": {
+      "containerID": "containerd://bf0cc1620fb0d229aba649956e35d31a2e5393a4cb716e13873eb89d0f979ef6",
+      "exitCode": 137,
+      "finishedAt": "2026-12-05T14:57:34Z",
+      "reason": "OOMKilled",
+      "startedAt": "2026-12-05T14:57:33Z"
+    },
+    "pod": "oom-64-nplgz"
+  },
+  "tuned": {
+    "input_rows": 229388,
+    "selected_vacancies": 21089,
+    "vacancies_with_skills": 13557,
+    "single_occurrences": 74188,
+    "pair_occurrences": 243660,
+    "triple_occurrences": 656624,
+    "retried_chunks": 0,
+    "mapper_chunks": 918,
+    "s3_content_length": 847619384,
+    "s3_etag": "\"be9c1b4b3f57ff0e9771004c2a5fe78b-51\"",
+    "calculation_seconds": 45.578,
+    "distinct_1": 2505,
+    "distinct_2": 32840,
+    "distinct_3": 176878,
+    "stack_size": 20,
+    "memory": {
+      "self_maxrss_kib": 87752,
+      "children_maxrss_kib": 47836,
+      "memory.peak": 179912704,
+      "memory.current": 96727040,
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+    }
+  },
+  "verification": {
+    "profile": {
+      "equal_all_pairs": true,
+      "distinct_pairs": 32840,
+      "top10_equal": true,
+      "input_rows": 229388,
+      "selected_vacancies": 21089
+    },
+    "tuned": {
+      "equal_all_pairs": true,
+      "distinct_pairs": 32840,
+      "top10_equal": true,
+      "input_rows": 229388,
+      "selected_vacancies": 21089
+    },
+    "parallel": {
+      "equal_all_pairs": true,
+      "distinct_pairs": 32840,
+      "top10_equal": true,
+      "input_rows": 229388,
+      "selected_vacancies": 21089
+    }
+  },
+  "parallel": {
+    "input_rows": 229388,
+    "selected_vacancies": 21089,
+    "distinct_pairs": 32840,
+    "parts": [
+      {
+        "index": 0,
+        "input_rows": 57347,
+        "selected_vacancies": 5260,
+        "distinct_pairs": 16818,
+        "seconds": 14.101,
+        "memory": {
+          "self_maxrss_kib": 60008,
+          "children_maxrss_kib": 11092,
+          "memory.peak": 59367424,
+          "memory.current": 48205824,
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+        },
+        "source_key": "lab5/input/part-000.csv",
+        "stack_size": 20
+      },
+      {
+        "index": 1,
+        "input_rows": 57347,
+        "selected_vacancies": 5230,
+        "distinct_pairs": 16745,
+        "seconds": 14.023,
+        "memory": {
+          "self_maxrss_kib": 62132,
+          "children_maxrss_kib": 11100,
+          "memory.peak": 58707968,
+          "memory.current": 47861760,
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+        },
+        "source_key": "lab5/input/part-001.csv",
+        "stack_size": 20
+      },
+      {
+        "index": 2,
+        "input_rows": 57347,
+        "selected_vacancies": 5286,
+        "distinct_pairs": 15402,
+        "seconds": 14.097,
+        "memory": {
+          "self_maxrss_kib": 59608,
+          "children_maxrss_kib": 10620,
+          "memory.peak": 62013440,
+          "memory.current": 47464448,
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+        },
+        "source_key": "lab5/input/part-002.csv",
+        "stack_size": 20
+      },
+      {
+        "index": 3,
+        "input_rows": 57347,
+        "selected_vacancies": 5313,
+        "distinct_pairs": 15220,
+        "seconds": 14.344,
+        "memory": {
+          "self_maxrss_kib": 60720,
+          "children_maxrss_kib": 11072,
+          "memory.peak": 57405440,
+          "memory.current": 53198848,
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+        },
+        "source_key": "lab5/input/part-003.csv",
+        "stack_size": 20
+      }
+    ],
+    "memory": {
+      "self_maxrss_kib": 66696,
+      "children_maxrss_kib": 11184,
+      "memory.peak": 61571072,
+      "memory.current": 61571072,
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+    },
+    "pairs_sha256": "9b4b50f735a6d2e8e758ca4512faa98177d9876ca66e6fec0ca2d0e803b461be"
+  },
+  "scheduling": {
+    "node_allocatable_mcpu": 12000,
+    "baseline_requests_mcpu": 1050,
+    "blocker_request_mcpu": 10850,
+    "remaining_mcpu": 100,
+    "pending_condition": {
+      "lastProbeTime": null,
+      "lastTransitionTime": "2026-12-05T14:59:07Z",
+      "message": "0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.",
+      "observedGeneration": 1,
+      "reason": "Unschedulable",
+      "status": "False",
+      "type": "PodScheduled"
+    }
+  },
+  "preemption": {
+    "low_pod_uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab",
+    "low_was_running": true,
+    "events": [
+      {
+        "apiVersion": "v1",
+        "count": 1,
+        "eventTime": null,
+        "firstTimestamp": "2026-12-05T14:59:21Z",
+        "involvedObject": {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "low-priority",
+          "namespace": "lab5-scheduling",
+          "resourceVersion": "1371",
+          "uid": "8dcf59b0-c1d5-41fa-bce1-9d54810bc4ab"
+        },
+        "kind": "Event",
+        "lastTimestamp": "2026-12-05T14:59:21Z",
+        "message": "Preempted by pod dba8108f-2730-4abd-9bef-37aaea5aa096 on node lab5-control-plane",
+        "metadata": {
+          "creationTimestamp": "2026-12-05T14:59:21Z",
+          "name": "low-priority.18ee638db78dae66",
+          "namespace": "lab5-scheduling",
+          "resourceVersion": "1379",
+          "uid": "da847d20-b87e-4908-8b11-b5f6cfe829bd"
+        },
+        "reason": "Preempted",
+        "reportingComponent": "default-scheduler",
+        "reportingInstance": "",
+        "source": {
+          "component": "default-scheduler"
+        },
+        "type": "Normal"
+      }
+    ]
+  },
+  "quota": {
+    "first_request_mcpu": 600,
+    "second_request_mcpu": 600,
+    "hard_mcpu": 1000,
+    "exit_code": 1,
+    "error": "Error from server (Forbidden): error when creating \"C:\\\\Users\\\\evoro\\\\Documents\\\\Codex\\\\2026-12-05\\\\yarn-mesos-x20-x43e-kubernetes-scheduling\\\\outputs\\\\lab5\\\\k8s\\\\quota-rejected.yaml\": pods \"quota-rejected\" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=600m, used: requests.cpu=600m, limited: requests.cpu=1"
+  },
+  "finished_at": "2026-12-05T17:59:40+0300"
+}

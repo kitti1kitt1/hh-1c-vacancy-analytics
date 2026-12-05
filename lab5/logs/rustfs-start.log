@@ -1,0 +1,6 @@
+COMMAND: kubectl --context kind-lab5 -n lab5 logs deployment/rustfs
+Initializing data directories: /data/disk1 /data/disk2 /data/disk3 /data/disk4
+Initializing log directory: /logs
+Starting: /usr/bin/rustfs  /data/disk1 /data/disk2 /data/disk3 /data/disk4
+
+EXIT_CODE: 0

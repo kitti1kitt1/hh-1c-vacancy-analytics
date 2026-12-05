@@ -1,0 +1,4 @@
+COMMAND: kubectl --context kind-lab5 apply -f C:\Users\evoro\Documents\Codex\2026-12-05\yarn-mesos-x20-x43e-kubernetes-scheduling\outputs\lab5\k8s\low-priority.yaml
+pod/low-priority created
+
+EXIT_CODE: 0

@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite*
+kind.exe
+private/
+!baseline/*.csv
+!results/
+!results/**
+!tests/fixture.csv
