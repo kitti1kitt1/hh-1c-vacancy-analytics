@@ -395,11 +395,14 @@ table([['Файл / каталог', 'Назначение'],
        ['Start-Lab5.ps1; scripts/run_lab.py', 'Последовательность запуска и проверки условий'],
        ['baseline/', 'Исторические результаты ЛР №3, пересчёт и SHA-256'],
        ['results/run.json; results/*/', 'Машиночитаемые измерения и итоговые таблицы'],
-       ['logs/', 'Команды, stdout/stderr, describe, Pod status и события']], [202,297])
-para('Запуск выполняется из обычного PowerShell, имеющего доступ к Docker Desktop. '
-     'В этой сессии изолированная среда Codex могла читать данные и S3, но не имела '
-     'доступа к именованному каналу Docker Engine, поэтому локальный сценарий запущен '
-     'пользователем. Все вычисления и журналы получены на её компьютере.')
+       ['logs/', 'Команды, stdout/stderr, describe, Pod status и события'],
+       ['tests/; logs/pytest.log', '7 тестов парсинга CSV, фильтра, сочетаний и reduce: passed']], [202,297])
+para('Сценарий выполнен локально в Windows PowerShell с доступом к Docker Desktop. '
+     'Все вычисления, состояния Kubernetes и журналы получены на этом стенде. '
+     'Повторный запуск требует исходного CSV, четырёх объектов ЛР №2 и установленного kind.')
+para('<b>Репозиторий ЛР №5:</b> '
+     '<link href="https://github.com/kitti1kitt1/hh-1c-vacancy-analytics/tree/lab5-kubernetes/lab5" color="#137C8B">'
+     'hh-1c-vacancy-analytics, ветка lab5-kubernetes, каталог lab5</link>.', 'SmallRu')
 para('Исходный проект ЛР №3: '
      '<link href="https://github.com/kitti1kitt1/hh-1c-vacancy-analytics" color="#137C8B">'
      'github.com/kitti1kitt1/hh-1c-vacancy-analytics</link>. '
