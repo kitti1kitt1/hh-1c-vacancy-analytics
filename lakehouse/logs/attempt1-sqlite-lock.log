@@ -1,0 +1,73 @@
+BRONZE rows committed: 8968
+BRONZE rows committed: 18087
+BRONZE rows committed: 27146
+BRONZE rows committed: 36260
+BRONZE rows committed: 45565
+BRONZE rows committed: 54853
+BRONZE rows committed: 64031
+BRONZE rows committed: 73094
+BRONZE rows committed: 82203
+BRONZE rows committed: 91513
+BRONZE rows committed: 100733
+BRONZE rows committed: 109856
+BRONZE rows committed: 118889
+BRONZE rows committed: 127996
+BRONZE rows committed: 137067
+BRONZE rows committed: 146541
+BRONZE rows committed: 155426
+BRONZE rows committed: 164321
+BRONZE rows committed: 173456
+BRONZE rows committed: 182658
+BRONZE rows committed: 191477
+BRONZE rows committed: 200450
+BRONZE rows committed: 209267
+BRONZE rows committed: 218143
+BRONZE rows committed: 227083
+BRONZE rows committed: 229388
+STAGE COMPLETE: bronze
+26/12/07 11:34:35 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/07 11:34:39 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
+[Stage 0:===========================================================(1 + 0) / 1]                                                                                [Stage 3:>                                                          (0 + 2) / 9][Stage 3:=============>                                             (2 + 2) / 9][Stage 3:==========================>                                (4 + 2) / 9][Stage 3:=======================================>                   (6 + 2) / 9]                                                                                26/12/07 11:34:47 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 6:>                                                          (0 + 2) / 9][Stage 6:=============>                                             (2 + 2) / 9][Stage 6:===================>                                       (3 + 2) / 9][Stage 6:==========================>                                (4 + 2) / 9][Stage 6:================================>                          (5 + 2) / 9][Stage 6:=======================================>                   (6 + 2) / 9][Stage 6:====================================================>      (8 + 1) / 9]                                                                                [Stage 25:>                                                         (0 + 2) / 9][Stage 25:============>                                             (2 + 2) / 9][Stage 25:=========================>                                (4 + 2) / 9][Stage 25:===================================================>      (8 + 1) / 9]                                                                                Traceback (most recent call last):
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1185, in _commit_impl
+    self.engine.dialect.do_commit(self.connection)
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 727, in do_commit
+    dbapi_connection.commit()
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/lakehouse/project/pipeline.py", line 350, in <module>
+    main()
+  File "/lakehouse/project/pipeline.py", line 229, in main
+    silver = iceberg_from_df(catalog, 'silver.vacancies', clean, monthly=True)
+  File "/lakehouse/project/pipeline.py", line 66, in iceberg_from_df
+    table = catalog.create_table(ident, schema=arrow.schema,
+  File "/lakehouse/venv/lib/python3.10/site-packages/pyiceberg/catalog/sql.py", line 234, in create_table
+    session.commit()
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 1323, in commit
+    trans.commit()
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2658, in commit
+    self._do_commit()
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2763, in _do_commit
+    self._connection_commit_impl()
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2734, in _connection_commit_impl
+    self.connection._commit_impl()
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1187, in _commit_impl
+    self._handle_dbapi_exception(e, None, None, None, None)
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1185, in _commit_impl
+    self.engine.dialect.do_commit(self.connection)
+  File "/lakehouse/venv/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 727, in do_commit
+    dbapi_connection.commit()
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) database is locked
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

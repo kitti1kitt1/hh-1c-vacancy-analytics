@@ -1,0 +1,29 @@
+[
+  {
+    "stack_size": 1,
+    "groups": 2510,
+    "visible_30": 136,
+    "visible_10": 311,
+    "newly_visible": 175,
+    "count_changes": 0,
+    "old_median_changes": 0
+  },
+  {
+    "stack_size": 2,
+    "groups": 34366,
+    "visible_30": 679,
+    "visible_10": 2134,
+    "newly_visible": 1455,
+    "count_changes": 0,
+    "old_median_changes": 0
+  },
+  {
+    "stack_size": 3,
+    "groups": 211211,
+    "visible_30": 1315,
+    "visible_10": 6375,
+    "newly_visible": 5060,
+    "count_changes": 0,
+    "old_median_changes": 0
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-07T11:39:09.008780+00:00",
+  "as_of": "2026-12-07",
+  "stages": [
+    "bronze",
+    "silver",
+    "gold-hw3-and-verification",
+    "new-version-tag-read-and-snapshots"
+  ],
+  "tax_model": "annualized_2023_2024_13pct_15pct_above_5m",
+  "spark_master": "local[2]",
+  "source_bytes": 847619384,
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "bronze_resumed": true,
+  "bronze": {
+    "rows": 229388,
+    "columns": 23,
+    "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n}",
+    "snapshot_id": 6156460439115864736
+  },
+  "versions": {
+    "spark": "3.5.7",
+    "iceberg_java": "1.10.0",
+    "pyiceberg": "0.10.0"
+  },
+  "selected_before_dq": 21089,
+  "quality": {
+    "required_fields": 0,
+    "publication_parse": 0,
+    "publication_future": 0,
+    "salary_parse": 0,
+    "salary_inverted": 0,
+    "non_rub_salary": 21,
+    "gross_unknown": 3,
+    "salary_net_range": 12,
+    "skills_normalization": 0,
+    "duplicate_ids": 0,
+    "empty_skills_allowed": 7532,
+    "quarantined_records": 0
+  },
+  "silver": {
+    "rows": 21089,
+    "spec": "[\n  1000: published_month: month(6)\n]",
+    "schema": "table {\n  1: vacancy_id: optional long\n  2: name: optional string\n  3: role: optional string\n  4: area: optional string\n  5: employer_id: optional long\n  6: published_at: optional date\n  7: snapshot_date: optional date\n  8: salary_lo: optional double\n  9: salary_hi: optional double\n  10: gross: optional boolean\n  11: currency: optional string\n  12: salary_rub_hw3: optional double\n  13: salary_net: optional double\n  14: skills: required list<string>\n  15: dq_required_fields: required boolean\n  16: dq_publication_parse: required boolean\n  17: dq_publication_future: required boolean\n  18: dq_salary_parse: required boolean\n  19: dq_salary_inverted: required boolean\n  20: dq_non_rub_salary: required boolean\n  21: dq_gross_unknown: required boolean\n  22: dq_salary_net_range: required boolean\n  23: dq_skills_normalization: required boolean\n}",
+    "snapshot_id": 3401949893560750524
+  },
+  "groups": [
+    {
+      "stack_size": 1,
+      "groups": 2510,
+      "occurrences": 74537
+    },
+    {
+      "stack_size": 2,
+      "groups": 34366,
+      "occurrences": 251706
+    },
+    {
+      "stack_size": 3,
+      "groups": 211211,
+      "occurrences": 746586
+    }
+  ],
+  "hw3_snapshot_id": 6144104338704235606,
+  "hw3_salary_verification": [
+    {
+      "file": "salary_pairs_increase.csv",
+      "reference_rows": 20,
+      "joined_rows": 20,
+      "mismatches": 0
+    },
+    {
+      "file": "salary_pairs_decrease.csv",
+      "reference_rows": 20,
+      "joined_rows": 20,
+      "mismatches": 0
+    },
+    {
+      "file": "salary_triples_increase.csv",
+      "reference_rows": 20,
+      "joined_rows": 20,
+      "mismatches": 0
+    },
+    {
+      "file": "salary_triples_decrease.csv",
+      "reference_rows": 20,
+      "joined_rows": 20,
+      "mismatches": 0
+    }
+  ],
+  "hw3_frequency_verification": [
+    {
+      "stack_size": 1,
+      "reference_groups": 2505,
+      "mismatches": 0
+    },
+    {
+      "stack_size": 2,
+      "reference_groups": 32840,
+      "mismatches": 0
+    },
+    {
+      "stack_size": 3,
+      "reference_groups": 176878,
+      "mismatches": 0
+    }
+  ],
+  "version_comparison": [
+    {
+      "stack_size": 1,
+      "groups": 2510,
+      "visible_30": 136,
+      "visible_10": 311,
+      "newly_visible": 175,
+      "count_changes": 0,
+      "old_median_changes": 0
+    },
+    {
+      "stack_size": 2,
+      "groups": 34366,
+      "visible_30": 679,
+      "visible_10": 2134,
+      "newly_visible": 1455,
+      "count_changes": 0,
+      "old_median_changes": 0
+    },
+    {
+      "stack_size": 3,
+      "groups": 211211,
+      "visible_30": 1315,
+      "visible_10": 6375,
+      "newly_visible": 5060,
+      "count_changes": 0,
+      "old_median_changes": 0
+    }
+  ],
+  "snapshots": [
+    {
+      "committed_at": "2026-12-07 11:38:01.938000",
+      "snapshot_id": 6144104338704235606,
+      "parent_id": null,
+      "operation": "append",
+      "summary": {
+        "added-data-files": "1",
+        "total-equality-deletes": "0",
+        "added-records": "248087",
+        "total-position-deletes": "0",
+        "added-files-size": "951034",
+        "total-delete-files": "0",
+        "total-files-size": "951034",
+        "total-data-files": "1",
+        "total-records": "248087"
+      }
+    },
+    {
+      "committed_at": "2026-12-07 11:39:46.550000",
+      "snapshot_id": 4075213326528898073,
+      "parent_id": 6144104338704235606,
+      "operation": "overwrite",
+      "summary": {
+        "engine-version": "3.5.7",
+        "added-data-files": "8",
+        "total-equality-deletes": "0",
+        "app-id": "local-1796643551810",
+        "added-records": "248087",
+        "deleted-data-files": "1",
+        "deleted-records": "248087",
+        "total-records": "248087",
+        "spark.app.id": "local-1796643551810",
+        "removed-files-size": "951034",
+        "changed-partition-count": "1",
+        "engine-name": "spark",
+        "total-position-deletes": "0",
+        "added-files-size": "1309457",
+        "total-delete-files": "0",
+        "iceberg-version": "Apache Iceberg 1.10.0 (commit 2114bf631e49af532d66e2ce148ee49dd1dd1f1f)",
+        "total-files-size": "1309457",
+        "total-data-files": "8"
+      }
+    }
+  ],
+  "silver_salary": {
+    "vacancies": 21089,
+    "paid": 12669,
+    "median_net": 150000.0,
+    "median_hw3": 150000.0
+  },
+  "table_files": {
+    "bronze.vacancies": 26,
+    "silver.vacancies": 10,
+    "gold.skill_salary": 8
+  },
+  "gold_current_snapshot_id": 4075213326528898073,
+  "finished_at": "2026-12-07T11:39:49.870346+00:00"
+}

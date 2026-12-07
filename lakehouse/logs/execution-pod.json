@@ -1,0 +1,275 @@
+{
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"name\":\"lakehouse-runner\",\"namespace\":\"lakehouse-hw\"},\"spec\":{\"containers\":[{\"command\":[\"bash\",\"/setup/bootstrap.sh\"],\"env\":[{\"name\":\"SPARK_LOCAL_IP\",\"value\":\"127.0.0.1\"},{\"name\":\"PYSPARK_PYTHON\",\"value\":\"/lakehouse/venv/bin/python\"}],\"envFrom\":[{\"secretRef\":{\"name\":\"source-s3\"}}],\"image\":\"eclipse-temurin:17-jdk-jammy\",\"name\":\"runner\",\"resources\":{\"limits\":{\"cpu\":\"4\",\"memory\":\"6Gi\"},\"requests\":{\"cpu\":\"2\",\"memory\":\"4Gi\"}},\"volumeMounts\":[{\"mountPath\":\"/lakehouse\",\"name\":\"data\"},{\"mountPath\":\"/setup\",\"name\":\"setup\"}]}],\"restartPolicy\":\"Never\",\"volumes\":[{\"name\":\"data\",\"persistentVolumeClaim\":{\"claimName\":\"lakehouse-data\"}},{\"configMap\":{\"name\":\"lakehouse-setup\"},\"name\":\"setup\"}]}}\n"
+        },
+        "creationTimestamp": "2026-12-07T11:29:55Z",
+        "generation": 1,
+        "name": "lakehouse-runner",
+        "namespace": "lakehouse-hw",
+        "resourceVersion": "55396",
+        "uid": "5384448b-1d22-4d5c-acb5-0ad45dd02f5d"
+    },
+    "spec": {
+        "containers": [
+            {
+                "command": [
+                    "bash",
+                    "/setup/bootstrap.sh"
+                ],
+                "env": [
+                    {
+                        "name": "SPARK_LOCAL_IP",
+                        "value": "127.0.0.1"
+                    },
+                    {
+                        "name": "PYSPARK_PYTHON",
+                        "value": "/lakehouse/venv/bin/python"
+                    }
+                ],
+                "envFrom": [
+                    {
+                        "secretRef": {
+                            "name": "source-s3"
+                        }
+                    }
+                ],
+                "image": "eclipse-temurin:17-jdk-jammy",
+                "imagePullPolicy": "IfNotPresent",
+                "name": "runner",
+                "resources": {
+                    "limits": {
+                        "cpu": "4",
+                        "memory": "6Gi"
+                    },
+                    "requests": {
+                        "cpu": "2",
+                        "memory": "4Gi"
+                    }
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                    {
+                        "mountPath": "/lakehouse",
+                        "name": "data"
+                    },
+                    {
+                        "mountPath": "/setup",
+                        "name": "setup"
+                    },
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-g86nv",
+                        "readOnly": true
+                    }
+                ]
+            }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "nodeName": "lab5-control-plane",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 30,
+        "tolerations": [
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            },
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            }
+        ],
+        "volumes": [
+            {
+                "name": "data",
+                "persistentVolumeClaim": {
+                    "claimName": "lakehouse-data"
+                }
+            },
+            {
+                "configMap": {
+                    "defaultMode": 420,
+                    "name": "lakehouse-setup"
+                },
+                "name": "setup"
+            },
+            {
+                "name": "kube-api-access-g86nv",
+                "projected": {
+                    "defaultMode": 420,
+                    "sources": [
+                        {
+                            "serviceAccountToken": {
+                                "expirationSeconds": 3607,
+                                "path": "token"
+                            }
+                        },
+                        {
+                            "configMap": {
+                                "items": [
+                                    {
+                                        "key": "ca.crt",
+                                        "path": "ca.crt"
+                                    }
+                                ],
+                                "name": "kube-root-ca.crt"
+                            }
+                        },
+                        {
+                            "downwardAPI": {
+                                "items": [
+                                    {
+                                        "fieldRef": {
+                                            "apiVersion": "v1",
+                                            "fieldPath": "metadata.namespace"
+                                        },
+                                        "path": "namespace"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "status": {
+        "allocatedResources": {
+            "cpu": "2",
+            "memory": "4Gi"
+        },
+        "conditions": [
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-07T11:30:00Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "PodReadyToStartContainers"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-07T11:29:59Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "Initialized"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-07T11:30:37Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "Ready"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-07T11:30:37Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "ContainersReady"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-07T11:29:59Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "PodScheduled"
+            }
+        ],
+        "containerStatuses": [
+            {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "4Gi"
+                },
+                "containerID": "containerd://efc75783b0106984dd401d78ed6df76fb0ec1b86e362e5dabf66ba380b85f06c",
+                "image": "docker.io/library/eclipse-temurin:17-jdk-jammy",
+                "imageID": "docker.io/library/eclipse-temurin@sha256:8fa8154a51eb54bcc7d2579576ed1003beeb81e1efd6b9b2e2bee92d3e42ece3",
+                "lastState": {},
+                "name": "runner",
+                "ready": true,
+                "resources": {
+                    "limits": {
+                        "cpu": "4",
+                        "memory": "6Gi"
+                    },
+                    "requests": {
+                        "cpu": "2",
+                        "memory": "4Gi"
+                    }
+                },
+                "restartCount": 0,
+                "started": true,
+                "state": {
+                    "running": {
+                        "startedAt": "2026-12-07T11:30:37Z"
+                    }
+                },
+                "user": {
+                    "linux": {
+                        "gid": 0,
+                        "supplementalGroups": [
+                            0
+                        ],
+                        "uid": 0
+                    }
+                },
+                "volumeMounts": [
+                    {
+                        "mountPath": "/lakehouse",
+                        "name": "data"
+                    },
+                    {
+                        "mountPath": "/setup",
+                        "name": "setup"
+                    },
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-g86nv",
+                        "readOnly": true,
+                        "recursiveReadOnly": "Disabled"
+                    }
+                ]
+            }
+        ],
+        "hostIP": "172.26.0.2",
+        "hostIPs": [
+            {
+                "ip": "172.26.0.2"
+            }
+        ],
+        "observedGeneration": 1,
+        "phase": "Running",
+        "podIP": "10.244.0.24",
+        "podIPs": [
+            {
+                "ip": "10.244.0.24"
+            }
+        ],
+        "qosClass": "Burstable",
+        "resources": {
+            "limits": {
+                "cpu": "4",
+                "memory": "6Gi"
+            },
+            "requests": {
+                "cpu": "1999m",
+                "memory": "4Gi"
+            }
+        },
+        "startTime": "2026-12-07T11:29:59Z"
+    }
+}

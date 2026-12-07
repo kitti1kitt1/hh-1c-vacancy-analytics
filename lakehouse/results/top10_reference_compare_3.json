@@ -1,0 +1,92 @@
+[
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: предприятие 8",
+    "reference_frequency": 1555,
+    "vacancy_count": 1555,
+    "paid_count": 1139,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "1с: управление торговлей",
+    "reference_frequency": 1355,
+    "vacancy_count": 1355,
+    "paid_count": 1051,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "обновление конфигурации 1с",
+    "reference_frequency": 1297,
+    "vacancy_count": 1307,
+    "paid_count": 941,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: управление торговлей",
+    "reference_frequency": 1074,
+    "vacancy_count": 1074,
+    "paid_count": 808,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: документооборот",
+    "skill_3": "1с: предприятие 8",
+    "reference_frequency": 1063,
+    "vacancy_count": 1063,
+    "paid_count": 736,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: зарплата и управление персоналом",
+    "reference_frequency": 981,
+    "vacancy_count": 981,
+    "paid_count": 700,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "erp-системы на базе 1с",
+    "reference_frequency": 953,
+    "vacancy_count": 953,
+    "paid_count": 604,
+    "net_median": 160475.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: зарплата и управление персоналом",
+    "skill_3": "1с: предприятие 8",
+    "reference_frequency": 951,
+    "vacancy_count": 951,
+    "paid_count": 660,
+    "net_median": 152250.0
+  },
+  {
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "обновление конфигурации 1с",
+    "reference_frequency": 949,
+    "vacancy_count": 959,
+    "paid_count": 673,
+    "net_median": 150000.0
+  },
+  {
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "1с: управление торговлей",
+    "reference_frequency": 834,
+    "vacancy_count": 834,
+    "paid_count": 650,
+    "net_median": 150000.0
+  }
+]

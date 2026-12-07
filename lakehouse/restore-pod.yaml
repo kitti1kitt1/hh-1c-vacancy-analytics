@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: lakehouse-restore, namespace: lakehouse-hw}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 1Gi}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: lakehouse-restore-check, namespace: lakehouse-hw}
+spec:
+  restartPolicy: Never
+  containers:
+    - name: restore
+      image: python:3.10-slim-bookworm
+      command: [bash, -c]
+      args:
+        - 'set -e; tar -xzf /deps/lakehouse_tables.tar.gz -C /lakehouse; python /deps/project/restore_check.py | tee /lakehouse/restore_verification.json'
+      env:
+        - {name: PYTHONPATH, value: /deps/venv/lib/python3.10/site-packages}
+      resources:
+        requests: {cpu: 500m, memory: 512Mi}
+        limits: {cpu: '2', memory: 1Gi}
+      volumeMounts:
+        - {name: deps, mountPath: /deps, readOnly: true}
+        - {name: restored, mountPath: /lakehouse}
+  volumes:
+    - {name: deps, persistentVolumeClaim: {claimName: lakehouse-data}}
+    - {name: restored, persistentVolumeClaim: {claimName: lakehouse-restore}}

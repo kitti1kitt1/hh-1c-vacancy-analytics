@@ -1,0 +1,222 @@
+[
+  {
+    "stack_size": 2,
+    "skill_1": "1с",
+    "skill_2": "1с: crm проф",
+    "skill_3": "",
+    "reference_n": 21,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 21,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с",
+    "skill_2": "1с: предприятие",
+    "skill_3": "",
+    "reference_n": 45,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 45,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с",
+    "skill_2": "создание конфигурации 1с",
+    "skill_3": "",
+    "reference_n": 33,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 33,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с программирование",
+    "skill_2": "c++",
+    "skill_3": "",
+    "reference_n": 21,
+    "reference_median": 70000.0,
+    "legacy_median": 70000.0,
+    "paid_count": 21,
+    "new_net_median": 70000.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с программирование",
+    "skill_2": "умение работать в коллективе",
+    "skill_3": "",
+    "reference_n": 37,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 37,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: crm проф",
+    "skill_2": "1с: комплексная автоматизация",
+    "skill_3": "",
+    "reference_n": 34,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 34,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: crm проф",
+    "skill_2": "создание конфигурации 1с",
+    "skill_3": "",
+    "reference_n": 26,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 26,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "",
+    "reference_n": 73,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 73,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: комплексная автоматизация",
+    "skill_2": "erp systems",
+    "skill_3": "",
+    "reference_n": 21,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 21,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: предприятие",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "",
+    "reference_n": 62,
+    "reference_median": 65000.0,
+    "legacy_median": 65000.0,
+    "paid_count": 62,
+    "new_net_median": 60900.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: предприятие",
+    "skill_2": "проведение тестирований",
+    "skill_3": "",
+    "reference_n": 24,
+    "reference_median": 70000.0,
+    "legacy_median": 70000.0,
+    "paid_count": 24,
+    "new_net_median": 66100.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: розница",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "",
+    "reference_n": 34,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 34,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "1с: управление предприятием",
+    "skill_2": "разработка инструкций",
+    "skill_3": "",
+    "reference_n": 27,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 27,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "erp systems",
+    "skill_2": "создание конфигурации 1с",
+    "skill_3": "",
+    "reference_n": 29,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 29,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "erp-системы на базе 1с",
+    "skill_2": "работа с базами данных",
+    "skill_3": "",
+    "reference_n": 58,
+    "reference_median": 100000.0,
+    "legacy_median": 100000.0,
+    "paid_count": 58,
+    "new_net_median": 100000.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "erp-системы на базе 1с",
+    "skill_2": "техническая поддержка",
+    "skill_3": "",
+    "reference_n": 39,
+    "reference_median": 100000.0,
+    "legacy_median": 100000.0,
+    "paid_count": 39,
+    "new_net_median": 100000.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "автоматизация процессов",
+    "skill_2": "бухгалтерский учет",
+    "skill_3": "",
+    "reference_n": 21,
+    "reference_median": 30000.0,
+    "legacy_median": 30000.0,
+    "paid_count": 21,
+    "new_net_median": 26100.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "аналитическое мышление",
+    "skill_2": "сбор и анализ информации",
+    "skill_3": "",
+    "reference_n": 26,
+    "reference_median": 55000.0,
+    "legacy_median": 55000.0,
+    "paid_count": 26,
+    "new_net_median": 47850.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "базы данных",
+    "skill_2": "работа с базами данных",
+    "skill_3": "",
+    "reference_n": 169,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 169,
+    "new_net_median": 65250.0
+  },
+  {
+    "stack_size": 2,
+    "skill_1": "базы данных",
+    "skill_2": "работа с большим объемом информации",
+    "skill_3": "",
+    "reference_n": 185,
+    "reference_median": 75000.0,
+    "legacy_median": 75000.0,
+    "paid_count": 185,
+    "new_net_median": 65250.0
+  }
+]

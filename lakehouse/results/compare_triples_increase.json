@@ -1,0 +1,222 @@
+[
+  {
+    "stack_size": 3,
+    "skill_1": "1c erp",
+    "skill_2": "1c: предприятие",
+    "skill_3": "1с программирование",
+    "reference_n": 22,
+    "reference_median": 260000.0,
+    "legacy_median": 260000.0,
+    "paid_count": 22,
+    "new_net_median": 226200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1c erp",
+    "skill_2": "1c: предприятие",
+    "skill_3": "1с: предприятие 8",
+    "reference_n": 22,
+    "reference_median": 260000.0,
+    "legacy_median": 260000.0,
+    "paid_count": 22,
+    "new_net_median": 226200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "git",
+    "reference_n": 25,
+    "reference_median": 280000.0,
+    "legacy_median": 280000.0,
+    "paid_count": 25,
+    "new_net_median": 252300.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "база данных",
+    "reference_n": 21,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 21,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие: бухгалтерский учет",
+    "skill_3": "бухгалтерский учет",
+    "reference_n": 22,
+    "reference_median": 260000.0,
+    "legacy_median": 260000.0,
+    "paid_count": 22,
+    "new_net_median": 228100.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "git",
+    "skill_3": "java",
+    "reference_n": 24,
+    "reference_median": 270000.0,
+    "legacy_median": 270000.0,
+    "paid_count": 24,
+    "new_net_median": 270000.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "java",
+    "skill_3": "sql",
+    "reference_n": 33,
+    "reference_median": 270000.0,
+    "legacy_median": 270000.0,
+    "paid_count": 33,
+    "new_net_median": 270000.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "java",
+    "skill_3": "xml",
+    "reference_n": 23,
+    "reference_median": 270000.0,
+    "legacy_median": 270000.0,
+    "paid_count": 23,
+    "new_net_median": 270000.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "база данных",
+    "skill_3": "разработка по",
+    "reference_n": 22,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 22,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "база данных",
+    "skill_3": "скд",
+    "reference_n": 22,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 22,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "разработка по",
+    "skill_3": "скд",
+    "reference_n": 54,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 54,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: предприятие: бухгалтерский учет",
+    "skill_3": "бухгалтерский учет",
+    "reference_n": 23,
+    "reference_median": 260000.0,
+    "legacy_median": 260000.0,
+    "paid_count": 23,
+    "new_net_median": 226200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: комплексная автоматизация",
+    "skill_2": "1с: управление предприятием",
+    "skill_3": "создание конфигурации 1с",
+    "reference_n": 36,
+    "reference_median": 250000.0,
+    "legacy_median": 250000.0,
+    "paid_count": 36,
+    "new_net_median": 217500.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "1с: предприятие: управление строительной организацией",
+    "reference_n": 20,
+    "reference_median": 265000.0,
+    "legacy_median": 265000.0,
+    "paid_count": 20,
+    "new_net_median": 262500.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие 8",
+    "skill_2": "1с: предприятие: бухгалтерский учет",
+    "skill_3": "бухгалтерский учет",
+    "reference_n": 21,
+    "reference_median": 260000.0,
+    "legacy_median": 260000.0,
+    "paid_count": 21,
+    "new_net_median": 230000.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие 8",
+    "skill_2": "база данных",
+    "skill_3": "разработка по",
+    "reference_n": 23,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 23,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие 8",
+    "skill_2": "база данных",
+    "skill_3": "скд",
+    "reference_n": 23,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 23,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие 8",
+    "skill_2": "разработка по",
+    "skill_3": "скд",
+    "reference_n": 56,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 56,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "базы данных",
+    "skill_2": "разработка по",
+    "skill_3": "скд",
+    "reference_n": 27,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 27,
+    "new_net_median": 239250.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "разработка по",
+    "skill_2": "скд",
+    "skill_3": "создание конфигурации 1с",
+    "reference_n": 34,
+    "reference_median": 275000.0,
+    "legacy_median": 275000.0,
+    "paid_count": 34,
+    "new_net_median": 239250.0
+  }
+]

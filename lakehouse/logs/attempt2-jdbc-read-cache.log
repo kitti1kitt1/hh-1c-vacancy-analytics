@@ -1,0 +1,18 @@
+STAGE COMPLETE: bronze
+26/12/07 11:35:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/07 11:35:51 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
+[Stage 3:>                                                          (0 + 2) / 9][Stage 3:=============>                                             (2 + 2) / 9][Stage 3:=======================================>                   (6 + 2) / 9]                                                                                26/12/07 11:35:57 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 6:>                                                          (0 + 2) / 9][Stage 6:=============>                                             (2 + 2) / 9][Stage 6:===================>                                       (3 + 2) / 9][Stage 6:==========================>                                (4 + 2) / 9][Stage 6:================================>                          (5 + 2) / 9][Stage 6:=======================================>                   (6 + 2) / 9][Stage 6:====================================================>      (8 + 1) / 9]                                                                                [Stage 25:>                                                         (0 + 2) / 9][Stage 25:============>                                             (2 + 2) / 9][Stage 25:================================>                         (5 + 2) / 9]                                                                                Traceback (most recent call last):
+  File "/lakehouse/project/pipeline.py", line 358, in <module>
+    main()
+  File "/lakehouse/project/pipeline.py", line 241, in main
+    export(SPARK.sql('''SELECT date_format(published_at,'yyyy-MM') month,count(*) vacancies,
+  File "/lakehouse/venv/lib/python3.10/site-packages/pyspark/sql/session.py", line 1631, in sql
+    return DataFrame(self._jsparkSession.sql(sqlQuery, litArgs), self)
+  File "/lakehouse/venv/lib/python3.10/site-packages/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+  File "/lakehouse/venv/lib/python3.10/site-packages/pyspark/errors/exceptions/captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.UnsupportedOperationException: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1

@@ -1,0 +1,102 @@
+[
+  {
+    "stack_size": 1,
+    "skill_1": "1с программирование",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 9952,
+    "paid_count": 6265,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: предприятие 8",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 5316,
+    "paid_count": 3613,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 3525,
+    "paid_count": 2291,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: управление торговлей",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 3061,
+    "paid_count": 2171,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "erp-системы на базе 1с",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 2658,
+    "paid_count": 1402,
+    "median_salary": 160950.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "обновление конфигурации 1с",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 2651,
+    "paid_count": 1739,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 2537,
+    "paid_count": 1571,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: документооборот",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 2311,
+    "paid_count": 1493,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "создание конфигурации 1с",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 1657,
+    "paid_count": 1110,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "1с: управление производственным предприятием",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 1454,
+    "paid_count": 903,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  }
+]

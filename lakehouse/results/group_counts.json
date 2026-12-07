@@ -1,0 +1,17 @@
+[
+  {
+    "stack_size": 1,
+    "groups": 2510,
+    "occurrences": 74537
+  },
+  {
+    "stack_size": 2,
+    "groups": 34366,
+    "occurrences": 251706
+  },
+  {
+    "stack_size": 3,
+    "groups": 211211,
+    "occurrences": 746586
+  }
+]

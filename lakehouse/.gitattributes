@@ -1,0 +1,4 @@
+*.csv -text -diff
+*.log -text -diff
+*.pdf binary
+*.gz binary

@@ -1,0 +1,222 @@
+[
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: управление торговлей",
+    "skill_3": "управляемые формы",
+    "reference_n": 20,
+    "reference_median": 57500.0,
+    "legacy_median": 57500.0,
+    "paid_count": 20,
+    "new_net_median": 52625.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "бухгалтерский учет",
+    "reference_n": 21,
+    "reference_median": 30000.0,
+    "legacy_median": 30000.0,
+    "paid_count": 21,
+    "new_net_median": 26100.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: предприятие",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 57,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 57,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: розница",
+    "skill_3": "erp-системы на базе 1с",
+    "reference_n": 53,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 53,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: розница",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 34,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 34,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "erp-системы на базе 1с",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 42,
+    "reference_median": 40000.0,
+    "legacy_median": 40000.0,
+    "paid_count": 42,
+    "new_net_median": 34800.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "1с: предприятие",
+    "skill_3": "1с: розница",
+    "reference_n": 65,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 65,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "1с: предприятие",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 34,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 34,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "1с: розница",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 31,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 31,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "1с: управление торговлей",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 46,
+    "reference_median": 60000.0,
+    "legacy_median": 60000.0,
+    "paid_count": 46,
+    "new_net_median": 52200.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "erp-системы на базе 1с",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 40,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 40,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: зарплата и управление персоналом",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "обновление конфигурации 1с",
+    "reference_n": 53,
+    "reference_median": 30000.0,
+    "legacy_median": 30000.0,
+    "paid_count": 53,
+    "new_net_median": 26100.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие",
+    "skill_2": "1с: розница",
+    "skill_3": "erp-системы на базе 1с",
+    "reference_n": 37,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 37,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие",
+    "skill_2": "1с: розница",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 31,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 31,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие",
+    "skill_2": "1с: розница",
+    "skill_3": "обновление конфигурации 1с",
+    "reference_n": 43,
+    "reference_median": 30000.0,
+    "legacy_median": 30000.0,
+    "paid_count": 43,
+    "new_net_median": 30000.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: предприятие",
+    "skill_2": "erp-системы на базе 1с",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 42,
+    "reference_median": 40000.0,
+    "legacy_median": 40000.0,
+    "paid_count": 42,
+    "new_net_median": 34800.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: розница",
+    "skill_2": "1с: управление торговлей",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 34,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 34,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: розница",
+    "skill_2": "erp-системы на базе 1с",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 31,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 31,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: розница",
+    "skill_2": "автоматизация процессов",
+    "skill_3": "обновление конфигурации 1с",
+    "reference_n": 34,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 34,
+    "new_net_median": 17400.0
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: управление торговлей",
+    "skill_2": "erp-системы на базе 1с",
+    "skill_3": "автоматизация процессов",
+    "reference_n": 38,
+    "reference_median": 20000.0,
+    "legacy_median": 20000.0,
+    "paid_count": 38,
+    "new_net_median": 17400.0
+  }
+]

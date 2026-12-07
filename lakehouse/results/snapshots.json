@@ -1,0 +1,45 @@
+[
+  {
+    "committed_at": "2026-12-07 11:38:01.938000",
+    "snapshot_id": 6144104338704235606,
+    "parent_id": null,
+    "operation": "append",
+    "summary": {
+      "added-data-files": "1",
+      "total-equality-deletes": "0",
+      "added-records": "248087",
+      "total-position-deletes": "0",
+      "added-files-size": "951034",
+      "total-delete-files": "0",
+      "total-files-size": "951034",
+      "total-data-files": "1",
+      "total-records": "248087"
+    }
+  },
+  {
+    "committed_at": "2026-12-07 11:39:46.550000",
+    "snapshot_id": 4075213326528898073,
+    "parent_id": 6144104338704235606,
+    "operation": "overwrite",
+    "summary": {
+      "engine-version": "3.5.7",
+      "added-data-files": "8",
+      "total-equality-deletes": "0",
+      "app-id": "local-1796643551810",
+      "added-records": "248087",
+      "deleted-data-files": "1",
+      "deleted-records": "248087",
+      "total-records": "248087",
+      "spark.app.id": "local-1796643551810",
+      "removed-files-size": "951034",
+      "changed-partition-count": "1",
+      "engine-name": "spark",
+      "total-position-deletes": "0",
+      "added-files-size": "1309457",
+      "total-delete-files": "0",
+      "iceberg-version": "Apache Iceberg 1.10.0 (commit 2114bf631e49af532d66e2ce148ee49dd1dd1f1f)",
+      "total-files-size": "1309457",
+      "total-data-files": "8"
+    }
+  }
+]

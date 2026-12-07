@@ -1,0 +1,20 @@
+[
+  {
+    "stack_size": 1,
+    "compared": 10,
+    "frequency_changes": 2,
+    "median_changes": 2
+  },
+  {
+    "stack_size": 2,
+    "compared": 10,
+    "frequency_changes": 2,
+    "median_changes": 2
+  },
+  {
+    "stack_size": 3,
+    "compared": 10,
+    "frequency_changes": 2,
+    "median_changes": 2
+  }
+]

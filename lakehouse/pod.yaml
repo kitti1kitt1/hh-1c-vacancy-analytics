@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Namespace
+metadata: {name: lakehouse-hw}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: lakehouse-data, namespace: lakehouse-hw}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 20Gi}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: lakehouse-runner, namespace: lakehouse-hw}
+spec:
+  restartPolicy: Never
+  containers:
+    - name: runner
+      image: eclipse-temurin:17-jdk-jammy
+      command: [bash, /setup/bootstrap.sh]
+      envFrom: [{secretRef: {name: source-s3}}]
+      env:
+        - {name: SPARK_LOCAL_IP, value: '127.0.0.1'}
+        - {name: PYSPARK_PYTHON, value: /lakehouse/venv/bin/python}
+      resources:
+        requests: {cpu: '2', memory: 4Gi}
+        limits: {cpu: '4', memory: 6Gi}
+      volumeMounts:
+        - {name: data, mountPath: /lakehouse}
+        - {name: setup, mountPath: /setup}
+  volumes:
+    - {name: data, persistentVolumeClaim: {claimName: lakehouse-data}}
+    - {name: setup, configMap: {name: lakehouse-setup}}

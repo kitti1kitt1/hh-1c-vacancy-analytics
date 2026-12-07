@@ -1,0 +1,102 @@
+[
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: предприятие 8",
+    "vacancy_count": 1555,
+    "paid_count": 1139,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "1с: управление торговлей",
+    "vacancy_count": 1355,
+    "paid_count": 1051,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "обновление конфигурации 1с",
+    "vacancy_count": 1307,
+    "paid_count": 941,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: управление торговлей",
+    "vacancy_count": 1074,
+    "paid_count": 808,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: документооборот",
+    "skill_3": "1с: предприятие 8",
+    "vacancy_count": 1063,
+    "paid_count": 736,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "1с: зарплата и управление персоналом",
+    "vacancy_count": 981,
+    "paid_count": 700,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: бухгалтерия",
+    "skill_3": "обновление конфигурации 1с",
+    "vacancy_count": 959,
+    "paid_count": 673,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "erp-системы на базе 1с",
+    "vacancy_count": 953,
+    "paid_count": 604,
+    "median_salary": 160475.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с программирование",
+    "skill_2": "1с: зарплата и управление персоналом",
+    "skill_3": "1с: предприятие 8",
+    "vacancy_count": 951,
+    "paid_count": 660,
+    "median_salary": 152250.0,
+    "min_paid": 30
+  },
+  {
+    "stack_size": 3,
+    "skill_1": "1с: бухгалтерия",
+    "skill_2": "1с: предприятие 8",
+    "skill_3": "1с: управление торговлей",
+    "vacancy_count": 834,
+    "paid_count": 650,
+    "median_salary": 150000.0,
+    "min_paid": 30
+  }
+]

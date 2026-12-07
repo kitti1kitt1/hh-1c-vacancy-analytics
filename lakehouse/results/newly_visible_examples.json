@@ -1,0 +1,152 @@
+[
+  {
+    "stack_size": 1,
+    "skill_1": "c++",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 55,
+    "paid_count": 29,
+    "median_salary": 55000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "написание тз",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 37,
+    "paid_count": 29,
+    "median_salary": 150000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "точность и внимательность к деталям",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 39,
+    "paid_count": 29,
+    "median_salary": 100000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "многозадачность",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 61,
+    "paid_count": 28,
+    "median_salary": 126770.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "планирование карьеры",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 79,
+    "paid_count": 28,
+    "median_salary": 102850.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "автоматизация бизнес-процессов",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 49,
+    "paid_count": 27,
+    "median_salary": 185000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "анализ кода",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 64,
+    "paid_count": 27,
+    "median_salary": 180000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "написание инструкций",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 46,
+    "paid_count": 27,
+    "median_salary": 115000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "сбор и анализ информации",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 32,
+    "paid_count": 27,
+    "median_salary": 47850.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "css",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 39,
+    "paid_count": 26,
+    "median_salary": 100000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "scrum",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 50,
+    "paid_count": 26,
+    "median_salary": 240990.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "консультирование пользователей",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 42,
+    "paid_count": 26,
+    "median_salary": 97500.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "основы бухгалтерского учета",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 34,
+    "paid_count": 26,
+    "median_salary": 174000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "тестирование",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 36,
+    "paid_count": 26,
+    "median_salary": 130000.0,
+    "min_paid": 10
+  },
+  {
+    "stack_size": 1,
+    "skill_1": "электронный документооборот",
+    "skill_2": "",
+    "skill_3": "",
+    "vacancy_count": 45,
+    "paid_count": 26,
+    "median_salary": 153300.0,
+    "min_paid": 10
+  }
+]

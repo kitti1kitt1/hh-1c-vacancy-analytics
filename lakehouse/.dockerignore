@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!pipeline.py
+!restore_check.py
+!compare_top10_hw3.py
+!export_tables.py
+!schema.json
+!reference/
+!reference/**
