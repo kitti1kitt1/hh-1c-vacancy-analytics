@@ -3,3 +3,7 @@ __pycache__/
 .env
 run-data/
 *.pyc
+!reference/*.csv
+!reference/**/*.csv
+!results/
+!results/**
